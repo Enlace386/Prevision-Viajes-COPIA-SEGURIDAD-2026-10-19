@@ -1,8 +1,8 @@
 {
   "source": "DGT DATEX2 v3.7",
   "sourceUrl": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-  "generatedAt": "2026-12-25T23:58:15.878547+00:00",
-  "count": 929,
+  "generatedAt": "2026-12-26T04:59:32.003902+00:00",
+  "count": 867,
   "incidents": [
     {
       "id": "2816645-0-0",
@@ -227,58 +227,6 @@
     },
     {
       "id": "13514422-0-0",
-      "lat": 42.54907,
-      "lon": -0.42510316,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-23",
-      "direction": "",
-      "municipality": "Jaca",
-      "province": "Huesca",
-      "severity": "",
-      "startTime": "2026-05-23T10:46:49.000+02:00"
-    },
-    {
-      "id": "13514422-0-1",
-      "lat": 42.54068,
-      "lon": -0.3978,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-23",
-      "direction": "",
-      "municipality": "Jaca",
-      "province": "Huesca",
-      "severity": "",
-      "startTime": "2026-05-23T10:46:49.000+02:00"
-    },
-    {
-      "id": "13514422-1-0",
-      "lat": 42.53986,
-      "lon": -0.35606816,
-      "event": "roadworks",
-      "description": "",
-      "road": "N-260a",
-      "direction": "",
-      "municipality": "Sabiñánigo",
-      "province": "Huesca",
-      "severity": "",
-      "startTime": "2026-05-23T10:43:00.000+02:00"
-    },
-    {
-      "id": "13514422-1-1",
-      "lat": 42.54703,
-      "lon": -0.34909785,
-      "event": "roadworks",
-      "description": "",
-      "road": "N-260a",
-      "direction": "",
-      "municipality": "Sabiñánigo",
-      "province": "Huesca",
-      "severity": "",
-      "startTime": "2026-05-23T10:43:00.000+02:00"
-    },
-    {
-      "id": "13514422-2-0",
       "lat": 42.5374,
       "lon": -0.37852547,
       "event": "roadworks",
@@ -291,7 +239,7 @@
       "startTime": "2026-03-05T10:59:54.000+01:00"
     },
     {
-      "id": "13514422-2-1",
+      "id": "13514422-0-1",
       "lat": 42.53749,
       "lon": -0.3773081,
       "event": "roadworks",
@@ -304,7 +252,7 @@
       "startTime": "2026-03-05T10:59:54.000+01:00"
     },
     {
-      "id": "13514422-3-0",
+      "id": "13514422-1-0",
       "lat": 42.534897,
       "lon": -0.37122956,
       "event": "roadworks",
@@ -317,7 +265,7 @@
       "startTime": "2025-10-17T13:38:12.000+02:00"
     },
     {
-      "id": "13514422-3-1",
+      "id": "13514422-1-1",
       "lat": 42.540215,
       "lon": -0.3969102,
       "event": "roadworks",
@@ -328,6 +276,58 @@
       "province": "Huesca",
       "severity": "",
       "startTime": "2025-10-17T13:38:12.000+02:00"
+    },
+    {
+      "id": "13514422-2-0",
+      "lat": 42.53986,
+      "lon": -0.35606816,
+      "event": "roadworks",
+      "description": "",
+      "road": "N-260a",
+      "direction": "",
+      "municipality": "Sabiñánigo",
+      "province": "Huesca",
+      "severity": "",
+      "startTime": "2026-05-23T10:43:00.000+02:00"
+    },
+    {
+      "id": "13514422-2-1",
+      "lat": 42.54703,
+      "lon": -0.34909785,
+      "event": "roadworks",
+      "description": "",
+      "road": "N-260a",
+      "direction": "",
+      "municipality": "Sabiñánigo",
+      "province": "Huesca",
+      "severity": "",
+      "startTime": "2026-05-23T10:43:00.000+02:00"
+    },
+    {
+      "id": "13514422-3-0",
+      "lat": 42.54907,
+      "lon": -0.42510316,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-23",
+      "direction": "",
+      "municipality": "Jaca",
+      "province": "Huesca",
+      "severity": "",
+      "startTime": "2026-05-23T10:46:49.000+02:00"
+    },
+    {
+      "id": "13514422-3-1",
+      "lat": 42.54068,
+      "lon": -0.3978,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-23",
+      "direction": "",
+      "municipality": "Jaca",
+      "province": "Huesca",
+      "severity": "",
+      "startTime": "2026-05-23T10:46:49.000+02:00"
     },
     {
       "id": "15152737-0-0",
@@ -483,7 +483,7 @@
       "municipality": "Sevilla",
       "province": "Sevilla",
       "severity": "",
-      "startTime": "2026-01-16T08:09:44.000+01:00"
+      "startTime": "2026-01-16T08:09:49.000+01:00"
     },
     {
       "id": "15753241-0-1",
@@ -496,7 +496,7 @@
       "municipality": "Sevilla",
       "province": "Sevilla",
       "severity": "",
-      "startTime": "2026-01-16T08:09:44.000+01:00"
+      "startTime": "2026-01-16T08:09:49.000+01:00"
     },
     {
       "id": "15753241-1-0",
@@ -509,7 +509,7 @@
       "municipality": "Sevilla",
       "province": "Sevilla",
       "severity": "",
-      "startTime": "2026-01-16T08:09:49.000+01:00"
+      "startTime": "2026-01-16T08:09:44.000+01:00"
     },
     {
       "id": "15753241-1-1",
@@ -522,7 +522,7 @@
       "municipality": "Sevilla",
       "province": "Sevilla",
       "severity": "",
-      "startTime": "2026-01-16T08:09:49.000+01:00"
+      "startTime": "2026-01-16T08:09:44.000+01:00"
     },
     {
       "id": "15753241-2-0",
@@ -552,32 +552,6 @@
     },
     {
       "id": "16208586-0-0",
-      "lat": 39.17506,
-      "lon": -1.52431,
-      "event": "Incidencia de tráfico",
-      "description": "",
-      "road": "AB-201",
-      "direction": "",
-      "municipality": "Jorquera",
-      "province": "Albacete",
-      "severity": "",
-      "startTime": "2026-01-28T19:30:07.000+01:00"
-    },
-    {
-      "id": "16208586-0-1",
-      "lat": 39.18902,
-      "lon": -1.5964718,
-      "event": "Incidencia de tráfico",
-      "description": "",
-      "road": "AB-201",
-      "direction": "",
-      "municipality": "Jorquera",
-      "province": "Albacete",
-      "severity": "",
-      "startTime": "2026-01-28T19:30:07.000+01:00"
-    },
-    {
-      "id": "16208586-1-0",
       "lat": 39.17659,
       "lon": -1.51789,
       "event": "Incidencia de tráfico",
@@ -590,7 +564,7 @@
       "startTime": "2026-05-16T17:25:32.000+02:00"
     },
     {
-      "id": "16208586-1-1",
+      "id": "16208586-0-1",
       "lat": 39.176777,
       "lon": -1.5281256,
       "event": "Incidencia de tráfico",
@@ -603,7 +577,7 @@
       "startTime": "2026-05-16T17:25:32.000+02:00"
     },
     {
-      "id": "16208586-2-0",
+      "id": "16208586-1-0",
       "lat": 39.188675,
       "lon": -1.5949024,
       "event": "Incidencia de tráfico",
@@ -616,7 +590,7 @@
       "startTime": "2026-02-09T16:24:19.000+01:00"
     },
     {
-      "id": "16208586-2-1",
+      "id": "16208586-1-1",
       "lat": 39.16457,
       "lon": -1.6206584,
       "event": "Incidencia de tráfico",
@@ -627,6 +601,32 @@
       "province": "Albacete",
       "severity": "",
       "startTime": "2026-02-09T16:24:19.000+01:00"
+    },
+    {
+      "id": "16208586-2-0",
+      "lat": 39.17506,
+      "lon": -1.52431,
+      "event": "Incidencia de tráfico",
+      "description": "",
+      "road": "AB-201",
+      "direction": "",
+      "municipality": "Jorquera",
+      "province": "Albacete",
+      "severity": "",
+      "startTime": "2026-01-28T19:30:07.000+01:00"
+    },
+    {
+      "id": "16208586-2-1",
+      "lat": 39.18902,
+      "lon": -1.5964718,
+      "event": "Incidencia de tráfico",
+      "description": "",
+      "road": "AB-201",
+      "direction": "",
+      "municipality": "Jorquera",
+      "province": "Albacete",
+      "severity": "",
+      "startTime": "2026-01-28T19:30:07.000+01:00"
     },
     {
       "id": "16351057-0-0",
@@ -657,7 +657,7 @@
     {
       "id": "16460865-0-0",
       "lat": 38.10567,
-      "lon": -3.114956,
+      "lon": -3.1149561,
       "event": "roadworks",
       "description": "",
       "road": "A-32",
@@ -735,7 +735,7 @@
     {
       "id": "16460865-3-0",
       "lat": 38.10567,
-      "lon": -3.1149561,
+      "lon": -3.114956,
       "event": "roadworks",
       "description": "",
       "road": "A-32",
@@ -787,7 +787,7 @@
     {
       "id": "16478363-0-0",
       "lat": 37.40024,
-      "lon": -3.525099,
+      "lon": -3.5251,
       "event": "Incidencia de tráfico",
       "description": "",
       "road": "A-4000R1",
@@ -800,7 +800,7 @@
     {
       "id": "16478363-1-0",
       "lat": 37.40024,
-      "lon": -3.5251,
+      "lon": -3.525099,
       "event": "Incidencia de tráfico",
       "description": "",
       "road": "A-4000R1",
@@ -1276,7 +1276,7 @@
       "municipality": "Miengo",
       "province": "Cantabria",
       "severity": "",
-      "startTime": "2026-03-20T14:20:19.000+01:00"
+      "startTime": "2026-03-20T14:20:16.000+01:00"
     },
     {
       "id": "17513201-0-1",
@@ -1289,7 +1289,7 @@
       "municipality": "Miengo",
       "province": "Cantabria",
       "severity": "",
-      "startTime": "2026-03-20T14:20:19.000+01:00"
+      "startTime": "2026-03-20T14:20:16.000+01:00"
     },
     {
       "id": "17513201-1-0",
@@ -1302,7 +1302,7 @@
       "municipality": "Miengo",
       "province": "Cantabria",
       "severity": "",
-      "startTime": "2026-03-20T14:20:16.000+01:00"
+      "startTime": "2026-03-20T14:20:19.000+01:00"
     },
     {
       "id": "17513201-1-1",
@@ -1315,7 +1315,7 @@
       "municipality": "Miengo",
       "province": "Cantabria",
       "severity": "",
-      "startTime": "2026-03-20T14:20:16.000+01:00"
+      "startTime": "2026-03-20T14:20:19.000+01:00"
     },
     {
       "id": "17513301-0-0",
@@ -1540,58 +1540,6 @@
     },
     {
       "id": "18367717-0-0",
-      "lat": 36.759094,
-      "lon": -5.3622985,
-      "event": "Incidencia de tráfico",
-      "description": "",
-      "road": "A-372",
-      "direction": "",
-      "municipality": "Grazalema",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-06-26T11:44:10.000+02:00"
-    },
-    {
-      "id": "18367717-0-1",
-      "lat": 36.76135,
-      "lon": -5.360078,
-      "event": "Incidencia de tráfico",
-      "description": "",
-      "road": "A-372",
-      "direction": "",
-      "municipality": "Grazalema",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-06-26T11:44:10.000+02:00"
-    },
-    {
-      "id": "18367717-1-0",
-      "lat": 36.752773,
-      "lon": -5.349793,
-      "event": "Incidencia de tráfico",
-      "description": "",
-      "road": "A-372",
-      "direction": "",
-      "municipality": "Grazalema",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-06-26T11:44:10.000+02:00"
-    },
-    {
-      "id": "18367717-1-1",
-      "lat": 36.760555,
-      "lon": -5.3856072,
-      "event": "Incidencia de tráfico",
-      "description": "",
-      "road": "A-372",
-      "direction": "",
-      "municipality": "Grazalema",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-06-26T11:44:10.000+02:00"
-    },
-    {
-      "id": "18367717-2-0",
       "lat": 36.75757,
       "lon": -5.37021,
       "event": "Incidencia de tráfico",
@@ -1604,9 +1552,61 @@
       "startTime": "2026-06-26T11:44:10.000+02:00"
     },
     {
-      "id": "18367717-2-1",
+      "id": "18367717-0-1",
       "lat": 36.752243,
       "lon": -5.5065794,
+      "event": "Incidencia de tráfico",
+      "description": "",
+      "road": "A-372",
+      "direction": "",
+      "municipality": "Grazalema",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-06-26T11:44:10.000+02:00"
+    },
+    {
+      "id": "18367717-1-0",
+      "lat": 36.759094,
+      "lon": -5.3622985,
+      "event": "Incidencia de tráfico",
+      "description": "",
+      "road": "A-372",
+      "direction": "",
+      "municipality": "Grazalema",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-06-26T11:44:10.000+02:00"
+    },
+    {
+      "id": "18367717-1-1",
+      "lat": 36.76135,
+      "lon": -5.360078,
+      "event": "Incidencia de tráfico",
+      "description": "",
+      "road": "A-372",
+      "direction": "",
+      "municipality": "Grazalema",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-06-26T11:44:10.000+02:00"
+    },
+    {
+      "id": "18367717-2-0",
+      "lat": 36.752773,
+      "lon": -5.349793,
+      "event": "Incidencia de tráfico",
+      "description": "",
+      "road": "A-372",
+      "direction": "",
+      "municipality": "Grazalema",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-06-26T11:44:10.000+02:00"
+    },
+    {
+      "id": "18367717-2-1",
+      "lat": 36.760555,
+      "lon": -5.3856072,
       "event": "Incidencia de tráfico",
       "description": "",
       "road": "A-372",
@@ -1748,32 +1748,6 @@
     },
     {
       "id": "18911506-0-0",
-      "lat": 39.31994,
-      "lon": -2.4672434,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-43",
-      "direction": "",
-      "municipality": "San Clemente",
-      "province": "Cuenca",
-      "severity": "",
-      "startTime": "2026-05-12T09:02:47.000+02:00"
-    },
-    {
-      "id": "18911506-0-1",
-      "lat": 39.33114,
-      "lon": -2.4579914,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-43",
-      "direction": "",
-      "municipality": "San Clemente",
-      "province": "Cuenca",
-      "severity": "",
-      "startTime": "2026-05-12T09:02:47.000+02:00"
-    },
-    {
-      "id": "18911506-1-0",
       "lat": 39.331066,
       "lon": -2.457746,
       "event": "roadworks",
@@ -1786,7 +1760,7 @@
       "startTime": "2026-05-12T09:02:37.000+02:00"
     },
     {
-      "id": "18911506-1-1",
+      "id": "18911506-0-1",
       "lat": 39.31994,
       "lon": -2.4672434,
       "event": "roadworks",
@@ -1797,6 +1771,32 @@
       "province": "Cuenca",
       "severity": "",
       "startTime": "2026-05-12T09:02:37.000+02:00"
+    },
+    {
+      "id": "18911506-1-0",
+      "lat": 39.31994,
+      "lon": -2.4672434,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-43",
+      "direction": "",
+      "municipality": "San Clemente",
+      "province": "Cuenca",
+      "severity": "",
+      "startTime": "2026-05-12T09:02:47.000+02:00"
+    },
+    {
+      "id": "18911506-1-1",
+      "lat": 39.33114,
+      "lon": -2.4579914,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-43",
+      "direction": "",
+      "municipality": "San Clemente",
+      "province": "Cuenca",
+      "severity": "",
+      "startTime": "2026-05-12T09:02:47.000+02:00"
     },
     {
       "id": "18927633-0-0",
@@ -1982,32 +1982,6 @@
     },
     {
       "id": "19642895-0-0",
-      "lat": 43.41106,
-      "lon": -3.9772303,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-67",
-      "direction": "",
-      "municipality": "Miengo",
-      "province": "Cantabria",
-      "severity": "",
-      "startTime": "2026-06-02T18:23:55.000+02:00"
-    },
-    {
-      "id": "19642895-0-1",
-      "lat": 43.41065,
-      "lon": -3.978736,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-67",
-      "direction": "",
-      "municipality": "Miengo",
-      "province": "Cantabria",
-      "severity": "",
-      "startTime": "2026-06-02T18:23:55.000+02:00"
-    },
-    {
-      "id": "19642895-1-0",
       "lat": 43.41024,
       "lon": -3.9801087,
       "event": "roadworks",
@@ -2020,7 +1994,7 @@
       "startTime": "2026-06-02T18:25:14.000+02:00"
     },
     {
-      "id": "19642895-1-1",
+      "id": "19642895-0-1",
       "lat": 43.409863,
       "lon": -3.9812305,
       "event": "roadworks",
@@ -2031,6 +2005,32 @@
       "province": "Cantabria",
       "severity": "",
       "startTime": "2026-06-02T18:25:14.000+02:00"
+    },
+    {
+      "id": "19642895-1-0",
+      "lat": 43.41106,
+      "lon": -3.9772303,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-67",
+      "direction": "",
+      "municipality": "Miengo",
+      "province": "Cantabria",
+      "severity": "",
+      "startTime": "2026-06-02T18:23:55.000+02:00"
+    },
+    {
+      "id": "19642895-1-1",
+      "lat": 43.41065,
+      "lon": -3.978736,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-67",
+      "direction": "",
+      "municipality": "Miengo",
+      "province": "Cantabria",
+      "severity": "",
+      "startTime": "2026-06-02T18:23:55.000+02:00"
     },
     {
       "id": "19642895-2-0",
@@ -2225,7 +2225,7 @@
       "municipality": "Garachico",
       "province": "Santa Cruz de Tenerife",
       "severity": "",
-      "startTime": "2026-08-03T09:41:03.000+02:00"
+      "startTime": "2026-08-03T09:41:18.000+02:00"
     },
     {
       "id": "20405610-0-1",
@@ -2238,7 +2238,7 @@
       "municipality": "Garachico",
       "province": "Santa Cruz de Tenerife",
       "severity": "",
-      "startTime": "2026-08-03T09:41:03.000+02:00"
+      "startTime": "2026-08-03T09:41:18.000+02:00"
     },
     {
       "id": "20405610-1-0",
@@ -2277,7 +2277,7 @@
       "municipality": "Garachico",
       "province": "Santa Cruz de Tenerife",
       "severity": "",
-      "startTime": "2026-08-03T09:41:18.000+02:00"
+      "startTime": "2026-08-03T09:41:03.000+02:00"
     },
     {
       "id": "20405610-2-1",
@@ -2290,12 +2290,12 @@
       "municipality": "Garachico",
       "province": "Santa Cruz de Tenerife",
       "severity": "",
-      "startTime": "2026-08-03T09:41:18.000+02:00"
+      "startTime": "2026-08-03T09:41:03.000+02:00"
     },
     {
       "id": "20406797-0-0",
-      "lat": 28.290081,
-      "lon": -16.810015,
+      "lat": 28.29113,
+      "lon": -16.81388,
       "event": "roadworks",
       "description": "",
       "road": "TF-375",
@@ -2303,10 +2303,62 @@
       "municipality": "Santiago del Teide",
       "province": "Santa Cruz de Tenerife",
       "severity": "",
-      "startTime": "2026-06-23T10:57:38.000+02:00"
+      "startTime": "2026-06-23T10:57:42.000+02:00"
     },
     {
       "id": "20406797-0-1",
+      "lat": 28.290121,
+      "lon": -16.809832,
+      "event": "roadworks",
+      "description": "",
+      "road": "TF-375",
+      "direction": "",
+      "municipality": "Santiago del Teide",
+      "province": "Santa Cruz de Tenerife",
+      "severity": "",
+      "startTime": "2026-06-23T10:57:42.000+02:00"
+    },
+    {
+      "id": "20406797-1-0",
+      "lat": 28.29113,
+      "lon": -16.81388,
+      "event": "roadworks",
+      "description": "",
+      "road": "TF-375",
+      "direction": "",
+      "municipality": "Santiago del Teide",
+      "province": "Santa Cruz de Tenerife",
+      "severity": "",
+      "startTime": "2026-06-23T10:57:46.000+02:00"
+    },
+    {
+      "id": "20406797-1-1",
+      "lat": 28.290121,
+      "lon": -16.809832,
+      "event": "roadworks",
+      "description": "",
+      "road": "TF-375",
+      "direction": "",
+      "municipality": "Santiago del Teide",
+      "province": "Santa Cruz de Tenerife",
+      "severity": "",
+      "startTime": "2026-06-23T10:57:46.000+02:00"
+    },
+    {
+      "id": "20406797-2-0",
+      "lat": 28.290081,
+      "lon": -16.810015,
+      "event": "roadworks",
+      "description": "",
+      "road": "TF-375",
+      "direction": "",
+      "municipality": "Santiago del Teide",
+      "province": "Santa Cruz de Tenerife",
+      "severity": "",
+      "startTime": "2026-06-23T10:57:38.000+02:00"
+    },
+    {
+      "id": "20406797-2-1",
       "lat": 28.29113,
       "lon": -16.81388,
       "event": "roadworks",
@@ -2319,7 +2371,7 @@
       "startTime": "2026-06-23T10:57:38.000+02:00"
     },
     {
-      "id": "20406797-1-0",
+      "id": "20406797-3-0",
       "lat": 28.290081,
       "lon": -16.810015,
       "event": "roadworks",
@@ -2332,7 +2384,7 @@
       "startTime": "2026-06-23T10:57:59.000+02:00"
     },
     {
-      "id": "20406797-1-1",
+      "id": "20406797-3-1",
       "lat": 28.29113,
       "lon": -16.81388,
       "event": "roadworks",
@@ -2345,59 +2397,33 @@
       "startTime": "2026-06-23T10:57:59.000+02:00"
     },
     {
-      "id": "20406797-2-0",
-      "lat": 28.29113,
-      "lon": -16.81388,
-      "event": "roadworks",
-      "description": "",
-      "road": "TF-375",
-      "direction": "",
-      "municipality": "Santiago del Teide",
-      "province": "Santa Cruz de Tenerife",
-      "severity": "",
-      "startTime": "2026-06-23T10:57:42.000+02:00"
-    },
-    {
-      "id": "20406797-2-1",
-      "lat": 28.290121,
-      "lon": -16.809832,
-      "event": "roadworks",
-      "description": "",
-      "road": "TF-375",
-      "direction": "",
-      "municipality": "Santiago del Teide",
-      "province": "Santa Cruz de Tenerife",
-      "severity": "",
-      "startTime": "2026-06-23T10:57:42.000+02:00"
-    },
-    {
-      "id": "20406797-3-0",
-      "lat": 28.29113,
-      "lon": -16.81388,
-      "event": "roadworks",
-      "description": "",
-      "road": "TF-375",
-      "direction": "",
-      "municipality": "Santiago del Teide",
-      "province": "Santa Cruz de Tenerife",
-      "severity": "",
-      "startTime": "2026-06-23T10:57:46.000+02:00"
-    },
-    {
-      "id": "20406797-3-1",
-      "lat": 28.290121,
-      "lon": -16.809832,
-      "event": "roadworks",
-      "description": "",
-      "road": "TF-375",
-      "direction": "",
-      "municipality": "Santiago del Teide",
-      "province": "Santa Cruz de Tenerife",
-      "severity": "",
-      "startTime": "2026-06-23T10:57:46.000+02:00"
-    },
-    {
       "id": "20453639-0-0",
+      "lat": 40.45242,
+      "lon": -3.60492,
+      "event": "roadworks",
+      "description": "",
+      "road": "M-12",
+      "direction": "",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "severity": "",
+      "startTime": "2026-07-17T17:06:46.000+02:00"
+    },
+    {
+      "id": "20453639-0-1",
+      "lat": 40.47434,
+      "lon": -3.6018844,
+      "event": "roadworks",
+      "description": "",
+      "road": "M-12",
+      "direction": "",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "severity": "",
+      "startTime": "2026-07-17T17:06:46.000+02:00"
+    },
+    {
+      "id": "20453639-1-0",
       "lat": 40.466198,
       "lon": -3.6068487,
       "event": "roadworks",
@@ -2410,7 +2436,7 @@
       "startTime": "2026-07-17T17:06:43.000+02:00"
     },
     {
-      "id": "20453639-0-1",
+      "id": "20453639-1-1",
       "lat": 40.45242,
       "lon": -3.60492,
       "event": "roadworks",
@@ -2421,32 +2447,6 @@
       "province": "Madrid",
       "severity": "",
       "startTime": "2026-07-17T17:06:43.000+02:00"
-    },
-    {
-      "id": "20453639-1-0",
-      "lat": 40.45242,
-      "lon": -3.60492,
-      "event": "roadworks",
-      "description": "",
-      "road": "M-12",
-      "direction": "",
-      "municipality": "Madrid",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-07-17T17:06:46.000+02:00"
-    },
-    {
-      "id": "20453639-1-1",
-      "lat": 40.47434,
-      "lon": -3.6018844,
-      "event": "roadworks",
-      "description": "",
-      "road": "M-12",
-      "direction": "",
-      "municipality": "Madrid",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-07-17T17:06:46.000+02:00"
     },
     {
       "id": "20538192-0-0",
@@ -2537,7 +2537,7 @@
       "municipality": "Sevilla",
       "province": "Sevilla",
       "severity": "",
-      "startTime": "2026-07-15T08:02:26.000+02:00"
+      "startTime": "2026-07-15T08:02:12.000+02:00"
     },
     {
       "id": "21037298-0-1",
@@ -2550,7 +2550,7 @@
       "municipality": "Sevilla",
       "province": "Sevilla",
       "severity": "",
-      "startTime": "2026-07-15T08:02:26.000+02:00"
+      "startTime": "2026-07-15T08:02:12.000+02:00"
     },
     {
       "id": "21037298-1-0",
@@ -2589,7 +2589,7 @@
       "municipality": "Sevilla",
       "province": "Sevilla",
       "severity": "",
-      "startTime": "2026-07-15T08:02:12.000+02:00"
+      "startTime": "2026-07-15T08:02:26.000+02:00"
     },
     {
       "id": "21037298-2-1",
@@ -2602,7 +2602,7 @@
       "municipality": "Sevilla",
       "province": "Sevilla",
       "severity": "",
-      "startTime": "2026-07-15T08:02:12.000+02:00"
+      "startTime": "2026-07-15T08:02:26.000+02:00"
     },
     {
       "id": "21042867-0-0",
@@ -2632,8 +2632,8 @@
     },
     {
       "id": "21083579-0-0",
-      "lat": 37.24208,
-      "lon": -6.5148573,
+      "lat": 37.157463,
+      "lon": -6.497031,
       "event": "roadworks",
       "description": "",
       "road": "A-483",
@@ -2641,36 +2641,10 @@
       "municipality": "Almonte",
       "province": "Huelva",
       "severity": "",
-      "startTime": "2026-07-15T07:44:05.000+02:00"
+      "startTime": "2026-07-15T07:44:03.000+02:00"
     },
     {
       "id": "21083579-0-1",
-      "lat": 37.157463,
-      "lon": -6.497031,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-483",
-      "direction": "",
-      "municipality": "Almonte",
-      "province": "Huelva",
-      "severity": "",
-      "startTime": "2026-07-15T07:44:05.000+02:00"
-    },
-    {
-      "id": "21083579-1-0",
-      "lat": 37.157463,
-      "lon": -6.497031,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-483",
-      "direction": "",
-      "municipality": "Almonte",
-      "province": "Huelva",
-      "severity": "",
-      "startTime": "2026-07-15T07:44:03.000+02:00"
-    },
-    {
-      "id": "21083579-1-1",
       "lat": 37.24208,
       "lon": -6.5148573,
       "event": "roadworks",
@@ -2683,33 +2657,33 @@
       "startTime": "2026-07-15T07:44:03.000+02:00"
     },
     {
+      "id": "21083579-1-0",
+      "lat": 37.24208,
+      "lon": -6.5148573,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-483",
+      "direction": "",
+      "municipality": "Almonte",
+      "province": "Huelva",
+      "severity": "",
+      "startTime": "2026-07-15T07:44:05.000+02:00"
+    },
+    {
+      "id": "21083579-1-1",
+      "lat": 37.157463,
+      "lon": -6.497031,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-483",
+      "direction": "",
+      "municipality": "Almonte",
+      "province": "Huelva",
+      "severity": "",
+      "startTime": "2026-07-15T07:44:05.000+02:00"
+    },
+    {
       "id": "21274316-0-0",
-      "lat": 43.39492,
-      "lon": -8.166505,
-      "event": "roadworks",
-      "description": "",
-      "road": "AP-9F",
-      "direction": "",
-      "municipality": "Pontedeume",
-      "province": "A Coruña",
-      "severity": "",
-      "startTime": "2026-12-10T15:15:40.000+01:00"
-    },
-    {
-      "id": "21274316-0-1",
-      "lat": 43.384712,
-      "lon": -8.177797,
-      "event": "roadworks",
-      "description": "",
-      "road": "AP-9F",
-      "direction": "",
-      "municipality": "Pontedeume",
-      "province": "A Coruña",
-      "severity": "",
-      "startTime": "2026-12-10T15:15:40.000+01:00"
-    },
-    {
-      "id": "21274316-1-0",
       "lat": 43.389233,
       "lon": -8.177579,
       "event": "roadworks",
@@ -2722,7 +2696,7 @@
       "startTime": "2026-12-10T15:15:17.000+01:00"
     },
     {
-      "id": "21274316-1-1",
+      "id": "21274316-0-1",
       "lat": 43.401554,
       "lon": -8.1617775,
       "event": "roadworks",
@@ -2735,7 +2709,7 @@
       "startTime": "2026-12-10T15:15:17.000+01:00"
     },
     {
-      "id": "21274316-2-0",
+      "id": "21274316-1-0",
       "lat": 43.423096,
       "lon": -8.15049,
       "event": "roadworks",
@@ -2748,7 +2722,7 @@
       "startTime": "2026-10-13T15:23:30.000+02:00"
     },
     {
-      "id": "21274316-2-1",
+      "id": "21274316-1-1",
       "lat": 43.437317,
       "lon": -8.162711,
       "event": "roadworks",
@@ -2759,6 +2733,32 @@
       "province": "A Coruña",
       "severity": "",
       "startTime": "2026-10-13T15:23:30.000+02:00"
+    },
+    {
+      "id": "21274316-2-0",
+      "lat": 43.39492,
+      "lon": -8.166505,
+      "event": "roadworks",
+      "description": "",
+      "road": "AP-9F",
+      "direction": "",
+      "municipality": "Pontedeume",
+      "province": "A Coruña",
+      "severity": "",
+      "startTime": "2026-12-10T15:15:40.000+01:00"
+    },
+    {
+      "id": "21274316-2-1",
+      "lat": 43.384712,
+      "lon": -8.177797,
+      "event": "roadworks",
+      "description": "",
+      "road": "AP-9F",
+      "direction": "",
+      "municipality": "Pontedeume",
+      "province": "A Coruña",
+      "severity": "",
+      "startTime": "2026-12-10T15:15:40.000+01:00"
     },
     {
       "id": "21439526-0-0",
@@ -2996,32 +2996,6 @@
     },
     {
       "id": "22296377-0-0",
-      "lat": 39.77604,
-      "lon": -5.62196,
-      "event": "roadworks",
-      "description": "",
-      "road": "CC-411",
-      "direction": "",
-      "municipality": "Valdecañas de Tajo",
-      "province": "Cáceres",
-      "severity": "highest",
-      "startTime": "2026-08-09T17:05:01.000+02:00"
-    },
-    {
-      "id": "22296377-0-1",
-      "lat": 39.774822,
-      "lon": -5.6261106,
-      "event": "roadworks",
-      "description": "",
-      "road": "CC-411",
-      "direction": "",
-      "municipality": "Valdecañas de Tajo",
-      "province": "Cáceres",
-      "severity": "highest",
-      "startTime": "2026-08-09T17:05:01.000+02:00"
-    },
-    {
-      "id": "22296377-1-0",
       "lat": 39.77824,
       "lon": -5.62449,
       "event": "roadworks",
@@ -3034,7 +3008,7 @@
       "startTime": "2026-08-09T17:05:01.000+02:00"
     },
     {
-      "id": "22296377-1-1",
+      "id": "22296377-0-1",
       "lat": 39.78061,
       "lon": -5.6294007,
       "event": "roadworks",
@@ -3042,6 +3016,32 @@
       "road": "CV privado Iberdrola",
       "direction": "",
       "municipality": "Almaraz",
+      "province": "Cáceres",
+      "severity": "highest",
+      "startTime": "2026-08-09T17:05:01.000+02:00"
+    },
+    {
+      "id": "22296377-1-0",
+      "lat": 39.77604,
+      "lon": -5.62196,
+      "event": "roadworks",
+      "description": "",
+      "road": "CC-411",
+      "direction": "",
+      "municipality": "Valdecañas de Tajo",
+      "province": "Cáceres",
+      "severity": "highest",
+      "startTime": "2026-08-09T17:05:01.000+02:00"
+    },
+    {
+      "id": "22296377-1-1",
+      "lat": 39.774822,
+      "lon": -5.6261106,
+      "event": "roadworks",
+      "description": "",
+      "road": "CC-411",
+      "direction": "",
+      "municipality": "Valdecañas de Tajo",
       "province": "Cáceres",
       "severity": "highest",
       "startTime": "2026-08-09T17:05:01.000+02:00"
@@ -3126,8 +3126,8 @@
     },
     {
       "id": "22748202-0-0",
-      "lat": 40.6423,
-      "lon": -1.4698719,
+      "lat": 40.660286,
+      "lon": -1.4535104,
       "event": "roadworks",
       "description": "",
       "road": "TE-V-9024",
@@ -3135,36 +3135,10 @@
       "municipality": "Peracense",
       "province": "Teruel",
       "severity": "highest",
-      "startTime": "2026-09-08T10:05:00.000+02:00"
+      "startTime": "2026-09-08T10:05:10.000+02:00"
     },
     {
       "id": "22748202-0-1",
-      "lat": 40.660286,
-      "lon": -1.4535104,
-      "event": "roadworks",
-      "description": "",
-      "road": "TE-V-9024",
-      "direction": "",
-      "municipality": "Peracense",
-      "province": "Teruel",
-      "severity": "highest",
-      "startTime": "2026-09-08T10:05:00.000+02:00"
-    },
-    {
-      "id": "22748202-1-0",
-      "lat": 40.660286,
-      "lon": -1.4535104,
-      "event": "roadworks",
-      "description": "",
-      "road": "TE-V-9024",
-      "direction": "",
-      "municipality": "Peracense",
-      "province": "Teruel",
-      "severity": "highest",
-      "startTime": "2026-09-08T10:05:10.000+02:00"
-    },
-    {
-      "id": "22748202-1-1",
       "lat": 40.6423,
       "lon": -1.4698719,
       "event": "roadworks",
@@ -3175,6 +3149,32 @@
       "province": "Teruel",
       "severity": "highest",
       "startTime": "2026-09-08T10:05:10.000+02:00"
+    },
+    {
+      "id": "22748202-1-0",
+      "lat": 40.6423,
+      "lon": -1.4698719,
+      "event": "roadworks",
+      "description": "",
+      "road": "TE-V-9024",
+      "direction": "",
+      "municipality": "Peracense",
+      "province": "Teruel",
+      "severity": "highest",
+      "startTime": "2026-09-08T10:05:00.000+02:00"
+    },
+    {
+      "id": "22748202-1-1",
+      "lat": 40.660286,
+      "lon": -1.4535104,
+      "event": "roadworks",
+      "description": "",
+      "road": "TE-V-9024",
+      "direction": "",
+      "municipality": "Peracense",
+      "province": "Teruel",
+      "severity": "highest",
+      "startTime": "2026-09-08T10:05:00.000+02:00"
     },
     {
       "id": "22784550-0-0",
@@ -3750,8 +3750,8 @@
     },
     {
       "id": "23716398-0-0",
-      "lat": 38.699318,
-      "lon": -0.38587314,
+      "lat": 38.699635,
+      "lon": -0.38244358,
       "event": "roadworks",
       "description": "",
       "road": "CV-70",
@@ -3759,36 +3759,10 @@
       "municipality": "Benilloba",
       "province": "Alacant/Alicante",
       "severity": "",
-      "startTime": "2026-09-18T07:25:27.000+02:00"
+      "startTime": "2026-09-18T07:25:23.000+02:00"
     },
     {
       "id": "23716398-0-1",
-      "lat": 38.699635,
-      "lon": -0.38244358,
-      "event": "roadworks",
-      "description": "",
-      "road": "CV-70",
-      "direction": "",
-      "municipality": "Benilloba",
-      "province": "Alacant/Alicante",
-      "severity": "",
-      "startTime": "2026-09-18T07:25:27.000+02:00"
-    },
-    {
-      "id": "23716398-1-0",
-      "lat": 38.699635,
-      "lon": -0.38244358,
-      "event": "roadworks",
-      "description": "",
-      "road": "CV-70",
-      "direction": "",
-      "municipality": "Benilloba",
-      "province": "Alacant/Alicante",
-      "severity": "",
-      "startTime": "2026-09-18T07:25:23.000+02:00"
-    },
-    {
-      "id": "23716398-1-1",
       "lat": 38.699318,
       "lon": -0.38587314,
       "event": "roadworks",
@@ -3799,6 +3773,32 @@
       "province": "Alacant/Alicante",
       "severity": "",
       "startTime": "2026-09-18T07:25:23.000+02:00"
+    },
+    {
+      "id": "23716398-1-0",
+      "lat": 38.699318,
+      "lon": -0.38587314,
+      "event": "roadworks",
+      "description": "",
+      "road": "CV-70",
+      "direction": "",
+      "municipality": "Benilloba",
+      "province": "Alacant/Alicante",
+      "severity": "",
+      "startTime": "2026-09-18T07:25:27.000+02:00"
+    },
+    {
+      "id": "23716398-1-1",
+      "lat": 38.699635,
+      "lon": -0.38244358,
+      "event": "roadworks",
+      "description": "",
+      "road": "CV-70",
+      "direction": "",
+      "municipality": "Benilloba",
+      "province": "Alacant/Alicante",
+      "severity": "",
+      "startTime": "2026-09-18T07:25:27.000+02:00"
     },
     {
       "id": "23736303-0-0",
@@ -4010,8 +4010,8 @@
     },
     {
       "id": "23966431-0-0",
-      "lat": 37.469074,
-      "lon": -4.1853228,
+      "lat": 37.45815,
+      "lon": -4.190421,
       "event": "roadworks",
       "description": "",
       "road": "A-333",
@@ -4019,36 +4019,10 @@
       "municipality": "Priego de Córdoba",
       "province": "Córdoba",
       "severity": "highest",
-      "startTime": "2026-10-28T12:13:27.000+01:00"
+      "startTime": "2026-10-28T12:13:23.000+01:00"
     },
     {
       "id": "23966431-0-1",
-      "lat": 37.45815,
-      "lon": -4.190421,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-333",
-      "direction": "",
-      "municipality": "Priego de Córdoba",
-      "province": "Córdoba",
-      "severity": "highest",
-      "startTime": "2026-10-28T12:13:27.000+01:00"
-    },
-    {
-      "id": "23966431-1-0",
-      "lat": 37.45815,
-      "lon": -4.190421,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-333",
-      "direction": "",
-      "municipality": "Priego de Córdoba",
-      "province": "Córdoba",
-      "severity": "highest",
-      "startTime": "2026-10-28T12:13:23.000+01:00"
-    },
-    {
-      "id": "23966431-1-1",
       "lat": 37.469074,
       "lon": -4.1853228,
       "event": "roadworks",
@@ -4059,6 +4033,32 @@
       "province": "Córdoba",
       "severity": "highest",
       "startTime": "2026-10-28T12:13:23.000+01:00"
+    },
+    {
+      "id": "23966431-1-0",
+      "lat": 37.469074,
+      "lon": -4.1853228,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-333",
+      "direction": "",
+      "municipality": "Priego de Córdoba",
+      "province": "Córdoba",
+      "severity": "highest",
+      "startTime": "2026-10-28T12:13:27.000+01:00"
+    },
+    {
+      "id": "23966431-1-1",
+      "lat": 37.45815,
+      "lon": -4.190421,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-333",
+      "direction": "",
+      "municipality": "Priego de Córdoba",
+      "province": "Córdoba",
+      "severity": "highest",
+      "startTime": "2026-10-28T12:13:27.000+01:00"
     },
     {
       "id": "24175992-0-0",
@@ -4136,7 +4136,7 @@
       "municipality": "Mutxamel",
       "province": "Alacant/Alicante",
       "severity": "",
-      "startTime": "2026-11-24T12:49:44.000+01:00"
+      "startTime": "2026-11-24T12:49:58.000+01:00"
     },
     {
       "id": "24243663-1-0",
@@ -4149,7 +4149,7 @@
       "municipality": "Mutxamel",
       "province": "Alacant/Alicante",
       "severity": "",
-      "startTime": "2026-11-24T12:49:58.000+01:00"
+      "startTime": "2026-11-24T12:49:44.000+01:00"
     },
     {
       "id": "24283785-0-0",
@@ -4361,32 +4361,6 @@
     },
     {
       "id": "24754565-0-0",
-      "lat": 43.484505,
-      "lon": -8.185176,
-      "event": "roadworks",
-      "description": "",
-      "road": "FE-14",
-      "direction": "",
-      "municipality": "Fene",
-      "province": "A Coruña",
-      "severity": "",
-      "startTime": "2026-10-20T13:01:13.000+02:00"
-    },
-    {
-      "id": "24754565-0-1",
-      "lat": 43.478786,
-      "lon": -8.179464,
-      "event": "roadworks",
-      "description": "",
-      "road": "FE-14",
-      "direction": "",
-      "municipality": "Fene",
-      "province": "A Coruña",
-      "severity": "",
-      "startTime": "2026-10-20T13:01:13.000+02:00"
-    },
-    {
-      "id": "24754565-1-0",
       "lat": 43.478737,
       "lon": -8.179518,
       "event": "roadworks",
@@ -4399,7 +4373,7 @@
       "startTime": "2026-10-20T13:01:02.000+02:00"
     },
     {
-      "id": "24754565-1-1",
+      "id": "24754565-0-1",
       "lat": 43.484447,
       "lon": -8.185225,
       "event": "roadworks",
@@ -4410,6 +4384,32 @@
       "province": "A Coruña",
       "severity": "",
       "startTime": "2026-10-20T13:01:02.000+02:00"
+    },
+    {
+      "id": "24754565-1-0",
+      "lat": 43.484505,
+      "lon": -8.185176,
+      "event": "roadworks",
+      "description": "",
+      "road": "FE-14",
+      "direction": "",
+      "municipality": "Fene",
+      "province": "A Coruña",
+      "severity": "",
+      "startTime": "2026-10-20T13:01:13.000+02:00"
+    },
+    {
+      "id": "24754565-1-1",
+      "lat": 43.478786,
+      "lon": -8.179464,
+      "event": "roadworks",
+      "description": "",
+      "road": "FE-14",
+      "direction": "",
+      "municipality": "Fene",
+      "province": "A Coruña",
+      "severity": "",
+      "startTime": "2026-10-20T13:01:13.000+02:00"
     },
     {
       "id": "24877626-0-0",
@@ -4465,19 +4465,71 @@
     },
     {
       "id": "24911450-0-0",
-      "lat": 39.41153,
-      "lon": -0.7864153,
+      "lat": 39.3971,
+      "lon": -0.7814249,
       "event": "roadworks",
       "description": "",
       "road": "CV-425",
       "direction": "",
-      "municipality": "Buñol",
+      "municipality": "Alborache",
       "province": "València/Valencia",
       "severity": "",
-      "startTime": "2026-10-22T09:02:03.000+02:00"
+      "startTime": "2026-10-22T09:02:31.000+02:00"
     },
     {
       "id": "24911450-0-1",
+      "lat": 39.411625,
+      "lon": -0.7864306,
+      "event": "roadworks",
+      "description": "",
+      "road": "CV-425",
+      "direction": "",
+      "municipality": "Alborache",
+      "province": "València/Valencia",
+      "severity": "",
+      "startTime": "2026-10-22T09:02:31.000+02:00"
+    },
+    {
+      "id": "24911450-1-0",
+      "lat": 39.41153,
+      "lon": -0.7864153,
+      "event": "roadworks",
+      "description": "",
+      "road": "CV-425",
+      "direction": "",
+      "municipality": "Buñol",
+      "province": "València/Valencia",
+      "severity": "",
+      "startTime": "2026-10-22T09:01:56.000+02:00"
+    },
+    {
+      "id": "24911450-1-1",
+      "lat": 39.396446,
+      "lon": -0.7809407,
+      "event": "roadworks",
+      "description": "",
+      "road": "CV-425",
+      "direction": "",
+      "municipality": "Buñol",
+      "province": "València/Valencia",
+      "severity": "",
+      "startTime": "2026-10-22T09:01:56.000+02:00"
+    },
+    {
+      "id": "24911450-2-0",
+      "lat": 39.41153,
+      "lon": -0.7864153,
+      "event": "roadworks",
+      "description": "",
+      "road": "CV-425",
+      "direction": "",
+      "municipality": "Buñol",
+      "province": "València/Valencia",
+      "severity": "",
+      "startTime": "2026-10-22T09:02:03.000+02:00"
+    },
+    {
+      "id": "24911450-2-1",
       "lat": 39.396446,
       "lon": -0.7809407,
       "event": "roadworks",
@@ -4490,72 +4542,46 @@
       "startTime": "2026-10-22T09:02:03.000+02:00"
     },
     {
-      "id": "24911450-1-0",
-      "lat": 39.3971,
-      "lon": -0.7814249,
-      "event": "roadworks",
-      "description": "",
-      "road": "CV-425",
-      "direction": "",
-      "municipality": "Alborache",
-      "province": "València/Valencia",
-      "severity": "",
-      "startTime": "2026-10-22T09:02:16.000+02:00"
-    },
-    {
-      "id": "24911450-1-1",
-      "lat": 39.411625,
-      "lon": -0.7864306,
-      "event": "roadworks",
-      "description": "",
-      "road": "CV-425",
-      "direction": "",
-      "municipality": "Alborache",
-      "province": "València/Valencia",
-      "severity": "",
-      "startTime": "2026-10-22T09:02:16.000+02:00"
-    },
-    {
-      "id": "24911450-2-0",
-      "lat": 39.3971,
-      "lon": -0.7814249,
-      "event": "roadworks",
-      "description": "",
-      "road": "CV-425",
-      "direction": "",
-      "municipality": "Alborache",
-      "province": "València/Valencia",
-      "severity": "",
-      "startTime": "2026-10-22T09:02:31.000+02:00"
-    },
-    {
-      "id": "24911450-2-1",
-      "lat": 39.411625,
-      "lon": -0.7864306,
-      "event": "roadworks",
-      "description": "",
-      "road": "CV-425",
-      "direction": "",
-      "municipality": "Alborache",
-      "province": "València/Valencia",
-      "severity": "",
-      "startTime": "2026-10-22T09:02:31.000+02:00"
-    },
-    {
       "id": "24911450-3-0",
-      "lat": 39.3971,
-      "lon": -0.7814249,
+      "lat": 39.41153,
+      "lon": -0.7864153,
       "event": "roadworks",
       "description": "",
       "road": "CV-425",
       "direction": "",
-      "municipality": "Alborache",
+      "municipality": "Buñol",
       "province": "València/Valencia",
       "severity": "",
-      "startTime": "2026-10-22T09:02:23.000+02:00"
+      "startTime": "2026-10-22T09:02:08.000+02:00"
     },
     {
       "id": "24911450-3-1",
+      "lat": 39.396446,
+      "lon": -0.7809407,
+      "event": "roadworks",
+      "description": "",
+      "road": "CV-425",
+      "direction": "",
+      "municipality": "Buñol",
+      "province": "València/Valencia",
+      "severity": "",
+      "startTime": "2026-10-22T09:02:08.000+02:00"
+    },
+    {
+      "id": "24911450-4-0",
+      "lat": 39.3971,
+      "lon": -0.7814249,
+      "event": "roadworks",
+      "description": "",
+      "road": "CV-425",
+      "direction": "",
+      "municipality": "Alborache",
+      "province": "València/Valencia",
+      "severity": "",
+      "startTime": "2026-10-22T09:02:23.000+02:00"
+    },
+    {
+      "id": "24911450-4-1",
       "lat": 39.411625,
       "lon": -0.7864306,
       "event": "roadworks",
@@ -4568,56 +4594,30 @@
       "startTime": "2026-10-22T09:02:23.000+02:00"
     },
     {
-      "id": "24911450-4-0",
-      "lat": 39.41153,
-      "lon": -0.7864153,
-      "event": "roadworks",
-      "description": "",
-      "road": "CV-425",
-      "direction": "",
-      "municipality": "Buñol",
-      "province": "València/Valencia",
-      "severity": "",
-      "startTime": "2026-10-22T09:02:08.000+02:00"
-    },
-    {
-      "id": "24911450-4-1",
-      "lat": 39.396446,
-      "lon": -0.7809407,
-      "event": "roadworks",
-      "description": "",
-      "road": "CV-425",
-      "direction": "",
-      "municipality": "Buñol",
-      "province": "València/Valencia",
-      "severity": "",
-      "startTime": "2026-10-22T09:02:08.000+02:00"
-    },
-    {
       "id": "24911450-5-0",
-      "lat": 39.41153,
-      "lon": -0.7864153,
+      "lat": 39.3971,
+      "lon": -0.7814249,
       "event": "roadworks",
       "description": "",
       "road": "CV-425",
       "direction": "",
-      "municipality": "Buñol",
+      "municipality": "Alborache",
       "province": "València/Valencia",
       "severity": "",
-      "startTime": "2026-10-22T09:01:56.000+02:00"
+      "startTime": "2026-10-22T09:02:16.000+02:00"
     },
     {
       "id": "24911450-5-1",
-      "lat": 39.396446,
-      "lon": -0.7809407,
+      "lat": 39.411625,
+      "lon": -0.7864306,
       "event": "roadworks",
       "description": "",
       "road": "CV-425",
       "direction": "",
-      "municipality": "Buñol",
+      "municipality": "Alborache",
       "province": "València/Valencia",
       "severity": "",
-      "startTime": "2026-10-22T09:01:56.000+02:00"
+      "startTime": "2026-10-22T09:02:16.000+02:00"
     },
     {
       "id": "24947277-0-0",
@@ -4656,7 +4656,7 @@
       "municipality": "Ribadesella",
       "province": "Asturias",
       "severity": "highest",
-      "startTime": "2026-10-26T09:15:24.000+01:00"
+      "startTime": "2026-10-26T09:15:45.000+01:00"
     },
     {
       "id": "24956690-1-0",
@@ -4669,7 +4669,7 @@
       "municipality": "Ribadesella",
       "province": "Asturias",
       "severity": "highest",
-      "startTime": "2026-10-26T09:15:45.000+01:00"
+      "startTime": "2026-10-26T09:15:24.000+01:00"
     },
     {
       "id": "24973936-0-0",
@@ -4777,84 +4777,6 @@
     },
     {
       "id": "25071986-0-0",
-      "lat": 36.311584,
-      "lon": -5.598942,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-381",
-      "direction": "",
-      "municipality": "Los Barrios",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-10-30T14:29:05.000+01:00"
-    },
-    {
-      "id": "25071986-0-1",
-      "lat": 36.31494,
-      "lon": -5.6002703,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-381",
-      "direction": "",
-      "municipality": "Los Barrios",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-10-30T14:29:05.000+01:00"
-    },
-    {
-      "id": "25071986-1-0",
-      "lat": 36.31494,
-      "lon": -5.6002703,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-381",
-      "direction": "",
-      "municipality": "Los Barrios",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-10-30T14:29:08.000+01:00"
-    },
-    {
-      "id": "25071986-1-1",
-      "lat": 36.311626,
-      "lon": -5.598742,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-381",
-      "direction": "",
-      "municipality": "Los Barrios",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-10-30T14:29:08.000+01:00"
-    },
-    {
-      "id": "25071986-2-0",
-      "lat": 36.31752,
-      "lon": -5.60093,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-381",
-      "direction": "",
-      "municipality": "Los Barrios",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-10-30T14:28:54.000+01:00"
-    },
-    {
-      "id": "25071986-2-1",
-      "lat": 36.32105,
-      "lon": -5.600571,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-381",
-      "direction": "",
-      "municipality": "Los Barrios",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-10-30T14:28:54.000+01:00"
-    },
-    {
-      "id": "25071986-3-0",
       "lat": 36.321064,
       "lon": -5.6003733,
       "event": "roadworks",
@@ -4867,7 +4789,7 @@
       "startTime": "2026-10-30T14:29:02.000+01:00"
     },
     {
-      "id": "25071986-3-1",
+      "id": "25071986-0-1",
       "lat": 36.31753,
       "lon": -5.6007633,
       "event": "roadworks",
@@ -4878,6 +4800,84 @@
       "province": "Cádiz",
       "severity": "",
       "startTime": "2026-10-30T14:29:02.000+01:00"
+    },
+    {
+      "id": "25071986-1-0",
+      "lat": 36.31752,
+      "lon": -5.60093,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-381",
+      "direction": "",
+      "municipality": "Los Barrios",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-10-30T14:28:54.000+01:00"
+    },
+    {
+      "id": "25071986-1-1",
+      "lat": 36.32105,
+      "lon": -5.600571,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-381",
+      "direction": "",
+      "municipality": "Los Barrios",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-10-30T14:28:54.000+01:00"
+    },
+    {
+      "id": "25071986-2-0",
+      "lat": 36.31494,
+      "lon": -5.6002703,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-381",
+      "direction": "",
+      "municipality": "Los Barrios",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-10-30T14:29:08.000+01:00"
+    },
+    {
+      "id": "25071986-2-1",
+      "lat": 36.311626,
+      "lon": -5.598742,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-381",
+      "direction": "",
+      "municipality": "Los Barrios",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-10-30T14:29:08.000+01:00"
+    },
+    {
+      "id": "25071986-3-0",
+      "lat": 36.311584,
+      "lon": -5.598942,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-381",
+      "direction": "",
+      "municipality": "Los Barrios",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-10-30T14:29:05.000+01:00"
+    },
+    {
+      "id": "25071986-3-1",
+      "lat": 36.31494,
+      "lon": -5.6002703,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-381",
+      "direction": "",
+      "municipality": "Los Barrios",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-10-30T14:29:05.000+01:00"
     },
     {
       "id": "25090678-0-0",
@@ -4942,7 +4942,7 @@
       "municipality": "Osorno la Mayor",
       "province": "Palencia",
       "severity": "",
-      "startTime": "2026-10-29T09:17:07.000+01:00"
+      "startTime": "2026-11-26T10:58:13.000+01:00"
     },
     {
       "id": "25122319-1-0",
@@ -4955,7 +4955,7 @@
       "municipality": "Osorno la Mayor",
       "province": "Palencia",
       "severity": "",
-      "startTime": "2026-11-26T10:58:13.000+01:00"
+      "startTime": "2026-10-29T09:17:07.000+01:00"
     },
     {
       "id": "25125611-0-0",
@@ -4985,45 +4985,19 @@
     },
     {
       "id": "25126781-0-0",
-      "lat": 39.49124,
-      "lon": -0.46996,
+      "lat": 39.50555,
+      "lon": -0.46204916,
       "event": "roadworks",
       "description": "",
       "road": "N-220",
       "direction": "",
-      "municipality": "Manises",
+      "municipality": "Paterna",
       "province": "València/Valencia",
       "severity": "highest",
-      "startTime": "2026-10-29T11:04:16.000+01:00"
+      "startTime": "2026-10-29T11:04:10.000+01:00"
     },
     {
       "id": "25126781-0-1",
-      "lat": 39.50555,
-      "lon": -0.46204916,
-      "event": "roadworks",
-      "description": "",
-      "road": "N-220",
-      "direction": "",
-      "municipality": "Manises",
-      "province": "València/Valencia",
-      "severity": "highest",
-      "startTime": "2026-10-29T11:04:16.000+01:00"
-    },
-    {
-      "id": "25126781-1-0",
-      "lat": 39.50555,
-      "lon": -0.46204916,
-      "event": "roadworks",
-      "description": "",
-      "road": "N-220",
-      "direction": "",
-      "municipality": "Paterna",
-      "province": "València/Valencia",
-      "severity": "highest",
-      "startTime": "2026-10-29T11:04:10.000+01:00"
-    },
-    {
-      "id": "25126781-1-1",
       "lat": 39.49124,
       "lon": -0.46996,
       "event": "roadworks",
@@ -5034,6 +5008,32 @@
       "province": "València/Valencia",
       "severity": "highest",
       "startTime": "2026-10-29T11:04:10.000+01:00"
+    },
+    {
+      "id": "25126781-1-0",
+      "lat": 39.49124,
+      "lon": -0.46996,
+      "event": "roadworks",
+      "description": "",
+      "road": "N-220",
+      "direction": "",
+      "municipality": "Manises",
+      "province": "València/Valencia",
+      "severity": "highest",
+      "startTime": "2026-10-29T11:04:16.000+01:00"
+    },
+    {
+      "id": "25126781-1-1",
+      "lat": 39.50555,
+      "lon": -0.46204916,
+      "event": "roadworks",
+      "description": "",
+      "road": "N-220",
+      "direction": "",
+      "municipality": "Manises",
+      "province": "València/Valencia",
+      "severity": "highest",
+      "startTime": "2026-10-29T11:04:16.000+01:00"
     },
     {
       "id": "25139864-0-0",
@@ -5063,8 +5063,8 @@
     },
     {
       "id": "25139864-1-0",
-      "lat": 36.75364,
-      "lon": -5.7970963,
+      "lat": 36.75698,
+      "lon": -5.7986836,
       "event": "roadworks",
       "description": "",
       "road": "A-372",
@@ -5072,12 +5072,12 @@
       "municipality": "Arcos de la Frontera",
       "province": "Cádiz",
       "severity": "",
-      "startTime": "2026-10-29T17:38:43.000+01:00"
+      "startTime": "2026-10-29T17:38:54.000+01:00"
     },
     {
       "id": "25139864-1-1",
-      "lat": 36.75695,
-      "lon": -5.798746,
+      "lat": 36.753735,
+      "lon": -5.797125,
       "event": "roadworks",
       "description": "",
       "road": "A-372",
@@ -5085,7 +5085,7 @@
       "municipality": "Arcos de la Frontera",
       "province": "Cádiz",
       "severity": "",
-      "startTime": "2026-10-29T17:38:43.000+01:00"
+      "startTime": "2026-10-29T17:38:54.000+01:00"
     },
     {
       "id": "25139864-2-0",
@@ -5115,8 +5115,8 @@
     },
     {
       "id": "25139864-3-0",
-      "lat": 36.75698,
-      "lon": -5.7986836,
+      "lat": 36.75364,
+      "lon": -5.7970963,
       "event": "roadworks",
       "description": "",
       "road": "A-372",
@@ -5124,12 +5124,12 @@
       "municipality": "Arcos de la Frontera",
       "province": "Cádiz",
       "severity": "",
-      "startTime": "2026-10-29T17:38:54.000+01:00"
+      "startTime": "2026-10-29T17:38:43.000+01:00"
     },
     {
       "id": "25139864-3-1",
-      "lat": 36.753735,
-      "lon": -5.797125,
+      "lat": 36.75695,
+      "lon": -5.798746,
       "event": "roadworks",
       "description": "",
       "road": "A-372",
@@ -5137,7 +5137,7 @@
       "municipality": "Arcos de la Frontera",
       "province": "Cádiz",
       "severity": "",
-      "startTime": "2026-10-29T17:38:54.000+01:00"
+      "startTime": "2026-10-29T17:38:43.000+01:00"
     },
     {
       "id": "25164897-0-0",
@@ -5271,8 +5271,8 @@
     },
     {
       "id": "25183612-1-0",
-      "lat": 43.483154,
-      "lon": -5.5287685,
+      "lat": 43.4627,
+      "lon": -5.5140686,
       "event": "roadworks",
       "description": "",
       "road": "A-8",
@@ -5280,12 +5280,12 @@
       "municipality": "Villaviciosa",
       "province": "Asturias",
       "severity": "",
-      "startTime": "2026-12-21T09:27:38.000+01:00"
+      "startTime": "2026-12-21T09:27:24.000+01:00"
     },
     {
       "id": "25183612-1-1",
-      "lat": 43.49274,
-      "lon": -5.5322204,
+      "lat": 43.480488,
+      "lon": -5.5277443,
       "event": "roadworks",
       "description": "",
       "road": "A-8",
@@ -5293,7 +5293,7 @@
       "municipality": "Villaviciosa",
       "province": "Asturias",
       "severity": "",
-      "startTime": "2026-12-21T09:27:38.000+01:00"
+      "startTime": "2026-12-21T09:27:24.000+01:00"
     },
     {
       "id": "25183612-2-0",
@@ -5323,8 +5323,8 @@
     },
     {
       "id": "25183612-3-0",
-      "lat": 43.4627,
-      "lon": -5.5140686,
+      "lat": 43.483154,
+      "lon": -5.5287685,
       "event": "roadworks",
       "description": "",
       "road": "A-8",
@@ -5332,12 +5332,12 @@
       "municipality": "Villaviciosa",
       "province": "Asturias",
       "severity": "",
-      "startTime": "2026-12-21T09:27:24.000+01:00"
+      "startTime": "2026-12-21T09:27:38.000+01:00"
     },
     {
       "id": "25183612-3-1",
-      "lat": 43.480488,
-      "lon": -5.5277443,
+      "lat": 43.49274,
+      "lon": -5.5322204,
       "event": "roadworks",
       "description": "",
       "road": "A-8",
@@ -5345,36 +5345,10 @@
       "municipality": "Villaviciosa",
       "province": "Asturias",
       "severity": "",
-      "startTime": "2026-12-21T09:27:24.000+01:00"
+      "startTime": "2026-12-21T09:27:38.000+01:00"
     },
     {
       "id": "25183650-0-0",
-      "lat": 43.514366,
-      "lon": -5.6205773,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-8",
-      "direction": "",
-      "municipality": "Gijón",
-      "province": "Asturias",
-      "severity": "",
-      "startTime": "2026-12-21T09:28:18.000+01:00"
-    },
-    {
-      "id": "25183650-0-1",
-      "lat": 43.51096,
-      "lon": -5.6045246,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-8",
-      "direction": "",
-      "municipality": "Gijón",
-      "province": "Asturias",
-      "severity": "",
-      "startTime": "2026-12-21T09:28:18.000+01:00"
-    },
-    {
-      "id": "25183650-1-0",
       "lat": 43.510788,
       "lon": -5.6045094,
       "event": "roadworks",
@@ -5387,7 +5361,7 @@
       "startTime": "2026-12-21T09:28:23.000+01:00"
     },
     {
-      "id": "25183650-1-1",
+      "id": "25183650-0-1",
       "lat": 43.5142,
       "lon": -5.620724,
       "event": "roadworks",
@@ -5398,6 +5372,32 @@
       "province": "Asturias",
       "severity": "",
       "startTime": "2026-12-21T09:28:23.000+01:00"
+    },
+    {
+      "id": "25183650-1-0",
+      "lat": 43.514366,
+      "lon": -5.6205773,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-8",
+      "direction": "",
+      "municipality": "Gijón",
+      "province": "Asturias",
+      "severity": "",
+      "startTime": "2026-12-21T09:28:18.000+01:00"
+    },
+    {
+      "id": "25183650-1-1",
+      "lat": 43.51096,
+      "lon": -5.6045246,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-8",
+      "direction": "",
+      "municipality": "Gijón",
+      "province": "Asturias",
+      "severity": "",
+      "startTime": "2026-12-21T09:28:18.000+01:00"
     },
     {
       "id": "25183718-0-0",
@@ -5453,6 +5453,32 @@
     },
     {
       "id": "25183718-2-0",
+      "lat": 42.443157,
+      "lon": -8.64814,
+      "event": "roadworks",
+      "description": "",
+      "road": "AP-9",
+      "direction": "",
+      "municipality": "Pontevedra",
+      "province": "Pontevedra",
+      "severity": "",
+      "startTime": "2026-11-03T13:56:12.000+01:00"
+    },
+    {
+      "id": "25183718-2-1",
+      "lat": 42.43643,
+      "lon": -8.650962,
+      "event": "roadworks",
+      "description": "",
+      "road": "AP-9",
+      "direction": "",
+      "municipality": "Pontevedra",
+      "province": "Pontevedra",
+      "severity": "",
+      "startTime": "2026-11-03T13:56:12.000+01:00"
+    },
+    {
+      "id": "25183718-3-0",
       "lat": 42.436497,
       "lon": -8.651076,
       "event": "roadworks",
@@ -5465,7 +5491,7 @@
       "startTime": "2026-11-03T13:47:13.000+01:00"
     },
     {
-      "id": "25183718-2-1",
+      "id": "25183718-3-1",
       "lat": 42.443157,
       "lon": -8.64814,
       "event": "roadworks",
@@ -5476,32 +5502,6 @@
       "province": "Pontevedra",
       "severity": "",
       "startTime": "2026-11-03T13:47:13.000+01:00"
-    },
-    {
-      "id": "25183718-3-0",
-      "lat": 42.443157,
-      "lon": -8.64814,
-      "event": "roadworks",
-      "description": "",
-      "road": "AP-9",
-      "direction": "",
-      "municipality": "Pontevedra",
-      "province": "Pontevedra",
-      "severity": "",
-      "startTime": "2026-11-03T13:56:12.000+01:00"
-    },
-    {
-      "id": "25183718-3-1",
-      "lat": 42.43643,
-      "lon": -8.650962,
-      "event": "roadworks",
-      "description": "",
-      "road": "AP-9",
-      "direction": "",
-      "municipality": "Pontevedra",
-      "province": "Pontevedra",
-      "severity": "",
-      "startTime": "2026-11-03T13:56:12.000+01:00"
     },
     {
       "id": "25235318-0-0",
@@ -5570,8 +5570,8 @@
     },
     {
       "id": "25245626-0-0",
-      "lat": 37.613964,
-      "lon": -4.7162657,
+      "lat": 37.611786,
+      "lon": -4.723419,
       "event": "roadworks",
       "description": "",
       "road": "A-3133",
@@ -5579,36 +5579,10 @@
       "municipality": "La Rambla",
       "province": "Córdoba",
       "severity": "highest",
-      "startTime": "2026-11-04T08:20:43.000+01:00"
+      "startTime": "2026-11-04T08:20:34.000+01:00"
     },
     {
       "id": "25245626-0-1",
-      "lat": 37.611786,
-      "lon": -4.723419,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-3133",
-      "direction": "",
-      "municipality": "La Rambla",
-      "province": "Córdoba",
-      "severity": "highest",
-      "startTime": "2026-11-04T08:20:43.000+01:00"
-    },
-    {
-      "id": "25245626-1-0",
-      "lat": 37.611786,
-      "lon": -4.723419,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-3133",
-      "direction": "",
-      "municipality": "La Rambla",
-      "province": "Córdoba",
-      "severity": "highest",
-      "startTime": "2026-11-04T08:20:34.000+01:00"
-    },
-    {
-      "id": "25245626-1-1",
       "lat": 37.613964,
       "lon": -4.7162657,
       "event": "roadworks",
@@ -5619,6 +5593,32 @@
       "province": "Córdoba",
       "severity": "highest",
       "startTime": "2026-11-04T08:20:34.000+01:00"
+    },
+    {
+      "id": "25245626-1-0",
+      "lat": 37.613964,
+      "lon": -4.7162657,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-3133",
+      "direction": "",
+      "municipality": "La Rambla",
+      "province": "Córdoba",
+      "severity": "highest",
+      "startTime": "2026-11-04T08:20:43.000+01:00"
+    },
+    {
+      "id": "25245626-1-1",
+      "lat": 37.611786,
+      "lon": -4.723419,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-3133",
+      "direction": "",
+      "municipality": "La Rambla",
+      "province": "Córdoba",
+      "severity": "highest",
+      "startTime": "2026-11-04T08:20:43.000+01:00"
     },
     {
       "id": "25267538-0-0",
@@ -5908,8 +5908,8 @@
     },
     {
       "id": "25504225-0-0",
-      "lat": 37.870464,
-      "lon": -4.714408,
+      "lat": 37.86379,
+      "lon": -4.76803,
       "event": "roadworks",
       "description": "",
       "road": "CO-3204",
@@ -5917,36 +5917,10 @@
       "municipality": "Córdoba",
       "province": "Córdoba",
       "severity": "",
-      "startTime": "2026-11-13T13:07:08.000+01:00"
+      "startTime": "2026-11-13T13:07:11.000+01:00"
     },
     {
       "id": "25504225-0-1",
-      "lat": 37.86379,
-      "lon": -4.76803,
-      "event": "roadworks",
-      "description": "",
-      "road": "CO-3204",
-      "direction": "",
-      "municipality": "Córdoba",
-      "province": "Córdoba",
-      "severity": "",
-      "startTime": "2026-11-13T13:07:08.000+01:00"
-    },
-    {
-      "id": "25504225-1-0",
-      "lat": 37.86379,
-      "lon": -4.76803,
-      "event": "roadworks",
-      "description": "",
-      "road": "CO-3204",
-      "direction": "",
-      "municipality": "Córdoba",
-      "province": "Córdoba",
-      "severity": "",
-      "startTime": "2026-11-13T13:07:11.000+01:00"
-    },
-    {
-      "id": "25504225-1-1",
       "lat": 37.870464,
       "lon": -4.714408,
       "event": "roadworks",
@@ -5957,6 +5931,32 @@
       "province": "Córdoba",
       "severity": "",
       "startTime": "2026-11-13T13:07:11.000+01:00"
+    },
+    {
+      "id": "25504225-1-0",
+      "lat": 37.870464,
+      "lon": -4.714408,
+      "event": "roadworks",
+      "description": "",
+      "road": "CO-3204",
+      "direction": "",
+      "municipality": "Córdoba",
+      "province": "Córdoba",
+      "severity": "",
+      "startTime": "2026-11-13T13:07:08.000+01:00"
+    },
+    {
+      "id": "25504225-1-1",
+      "lat": 37.86379,
+      "lon": -4.76803,
+      "event": "roadworks",
+      "description": "",
+      "road": "CO-3204",
+      "direction": "",
+      "municipality": "Córdoba",
+      "province": "Córdoba",
+      "severity": "",
+      "startTime": "2026-11-13T13:07:08.000+01:00"
     },
     {
       "id": "25506066-0-0",
@@ -6012,8 +6012,8 @@
     },
     {
       "id": "25508761-0-0",
-      "lat": 37.637688,
-      "lon": -0.9611069,
+      "lat": 37.633354,
+      "lon": -0.96208555,
       "event": "roadworks",
       "description": "",
       "road": "RM-F35",
@@ -6021,36 +6021,10 @@
       "municipality": "Cartagena",
       "province": "Murcia",
       "severity": "",
-      "startTime": "2026-12-10T18:40:27.000+01:00"
+      "startTime": "2026-12-10T18:40:21.000+01:00"
     },
     {
       "id": "25508761-0-1",
-      "lat": 37.633354,
-      "lon": -0.96208555,
-      "event": "roadworks",
-      "description": "",
-      "road": "RM-F35",
-      "direction": "",
-      "municipality": "Cartagena",
-      "province": "Murcia",
-      "severity": "",
-      "startTime": "2026-12-10T18:40:27.000+01:00"
-    },
-    {
-      "id": "25508761-1-0",
-      "lat": 37.633354,
-      "lon": -0.96208555,
-      "event": "roadworks",
-      "description": "",
-      "road": "RM-F35",
-      "direction": "",
-      "municipality": "Cartagena",
-      "province": "Murcia",
-      "severity": "",
-      "startTime": "2026-12-10T18:40:21.000+01:00"
-    },
-    {
-      "id": "25508761-1-1",
       "lat": 37.637688,
       "lon": -0.9611069,
       "event": "roadworks",
@@ -6061,6 +6035,32 @@
       "province": "Murcia",
       "severity": "",
       "startTime": "2026-12-10T18:40:21.000+01:00"
+    },
+    {
+      "id": "25508761-1-0",
+      "lat": 37.637688,
+      "lon": -0.9611069,
+      "event": "roadworks",
+      "description": "",
+      "road": "RM-F35",
+      "direction": "",
+      "municipality": "Cartagena",
+      "province": "Murcia",
+      "severity": "",
+      "startTime": "2026-12-10T18:40:27.000+01:00"
+    },
+    {
+      "id": "25508761-1-1",
+      "lat": 37.633354,
+      "lon": -0.96208555,
+      "event": "roadworks",
+      "description": "",
+      "road": "RM-F35",
+      "direction": "",
+      "municipality": "Cartagena",
+      "province": "Murcia",
+      "severity": "",
+      "startTime": "2026-12-10T18:40:27.000+01:00"
     },
     {
       "id": "25511422-0-0",
@@ -6229,7 +6229,7 @@
       "municipality": "Punxín",
       "province": "Ourense",
       "severity": "",
-      "startTime": "2026-12-10T13:13:19.000+01:00"
+      "startTime": "2026-12-10T13:15:04.000+01:00"
     },
     {
       "id": "25590922-0-1",
@@ -6242,7 +6242,7 @@
       "municipality": "Punxín",
       "province": "Ourense",
       "severity": "",
-      "startTime": "2026-12-10T13:13:19.000+01:00"
+      "startTime": "2026-12-10T13:15:04.000+01:00"
     },
     {
       "id": "25590922-1-0",
@@ -6281,7 +6281,7 @@
       "municipality": "Punxín",
       "province": "Ourense",
       "severity": "",
-      "startTime": "2026-12-10T13:15:04.000+01:00"
+      "startTime": "2026-12-10T13:13:19.000+01:00"
     },
     {
       "id": "25590922-2-1",
@@ -6294,7 +6294,7 @@
       "municipality": "Punxín",
       "province": "Ourense",
       "severity": "",
-      "startTime": "2026-12-10T13:15:04.000+01:00"
+      "startTime": "2026-12-10T13:13:19.000+01:00"
     },
     {
       "id": "25649289-0-0",
@@ -6376,32 +6376,6 @@
     },
     {
       "id": "25658610-1-0",
-      "lat": 40.98357,
-      "lon": -0.45,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-1402",
-      "direction": "",
-      "municipality": "Andorra",
-      "province": "Teruel",
-      "severity": "",
-      "startTime": "2026-11-16T11:25:01.000+01:00"
-    },
-    {
-      "id": "25658610-1-1",
-      "lat": 40.971016,
-      "lon": -0.53214324,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-1402",
-      "direction": "",
-      "municipality": "Andorra",
-      "province": "Teruel",
-      "severity": "",
-      "startTime": "2026-11-16T11:25:01.000+01:00"
-    },
-    {
-      "id": "25658610-2-0",
       "lat": 41.09194,
       "lon": -0.5017487,
       "event": "roadworks",
@@ -6414,7 +6388,7 @@
       "startTime": "2026-11-16T11:25:01.000+01:00"
     },
     {
-      "id": "25658610-2-1",
+      "id": "25658610-1-1",
       "lat": 41.00851,
       "lon": -0.6248985,
       "event": "roadworks",
@@ -6427,7 +6401,7 @@
       "startTime": "2026-11-16T11:25:01.000+01:00"
     },
     {
-      "id": "25658610-3-0",
+      "id": "25658610-2-0",
       "lat": 41.005096,
       "lon": -0.62553054,
       "event": "roadworks",
@@ -6440,7 +6414,7 @@
       "startTime": "2026-11-16T11:25:01.000+01:00"
     },
     {
-      "id": "25658610-3-1",
+      "id": "25658610-2-1",
       "lat": 40.971016,
       "lon": -0.53214324,
       "event": "roadworks",
@@ -6450,6 +6424,32 @@
       "municipality": "Oliete",
       "province": "Teruel",
       "severity": "highest",
+      "startTime": "2026-11-16T11:25:01.000+01:00"
+    },
+    {
+      "id": "25658610-3-0",
+      "lat": 40.98357,
+      "lon": -0.45,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-1402",
+      "direction": "",
+      "municipality": "Andorra",
+      "province": "Teruel",
+      "severity": "",
+      "startTime": "2026-11-16T11:25:01.000+01:00"
+    },
+    {
+      "id": "25658610-3-1",
+      "lat": 40.971016,
+      "lon": -0.53214324,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-1402",
+      "direction": "",
+      "municipality": "Andorra",
+      "province": "Teruel",
+      "severity": "",
       "startTime": "2026-11-16T11:25:01.000+01:00"
     },
     {
@@ -6515,7 +6515,7 @@
       "municipality": "Guijo de Granadilla",
       "province": "Cáceres",
       "severity": "",
-      "startTime": "2026-11-17T12:54:32.000+01:00"
+      "startTime": "2026-11-17T12:54:45.000+01:00"
     },
     {
       "id": "25674800-0-1",
@@ -6528,7 +6528,7 @@
       "municipality": "Guijo de Granadilla",
       "province": "Cáceres",
       "severity": "",
-      "startTime": "2026-11-17T12:54:32.000+01:00"
+      "startTime": "2026-11-17T12:54:45.000+01:00"
     },
     {
       "id": "25674800-1-0",
@@ -6541,7 +6541,7 @@
       "municipality": "Zarza de Granadilla",
       "province": "Cáceres",
       "severity": "",
-      "startTime": "2026-11-17T12:54:12.000+01:00"
+      "startTime": "2026-11-17T12:54:41.000+01:00"
     },
     {
       "id": "25674800-1-1",
@@ -6554,7 +6554,7 @@
       "municipality": "Zarza de Granadilla",
       "province": "Cáceres",
       "severity": "",
-      "startTime": "2026-11-17T12:54:12.000+01:00"
+      "startTime": "2026-11-17T12:54:41.000+01:00"
     },
     {
       "id": "25674800-2-0",
@@ -6567,7 +6567,7 @@
       "municipality": "Zarza de Granadilla",
       "province": "Cáceres",
       "severity": "",
-      "startTime": "2026-11-17T12:54:41.000+01:00"
+      "startTime": "2026-11-17T12:54:12.000+01:00"
     },
     {
       "id": "25674800-2-1",
@@ -6580,7 +6580,7 @@
       "municipality": "Zarza de Granadilla",
       "province": "Cáceres",
       "severity": "",
-      "startTime": "2026-11-17T12:54:41.000+01:00"
+      "startTime": "2026-11-17T12:54:12.000+01:00"
     },
     {
       "id": "25674800-3-0",
@@ -6593,7 +6593,7 @@
       "municipality": "Guijo de Granadilla",
       "province": "Cáceres",
       "severity": "",
-      "startTime": "2026-11-17T12:54:45.000+01:00"
+      "startTime": "2026-11-17T12:54:32.000+01:00"
     },
     {
       "id": "25674800-3-1",
@@ -6606,7 +6606,7 @@
       "municipality": "Guijo de Granadilla",
       "province": "Cáceres",
       "severity": "",
-      "startTime": "2026-11-17T12:54:45.000+01:00"
+      "startTime": "2026-11-17T12:54:32.000+01:00"
     },
     {
       "id": "25738707-0-0",
@@ -6662,32 +6662,6 @@
     },
     {
       "id": "25755843-0-0",
-      "lat": 38.11466,
-      "lon": -0.65738523,
-      "event": "roadworks",
-      "description": "",
-      "road": "N-332",
-      "direction": "",
-      "municipality": "San Fulgencio",
-      "province": "Alacant/Alicante",
-      "severity": "",
-      "startTime": "2026-11-22T19:26:37.000+01:00"
-    },
-    {
-      "id": "25755843-0-1",
-      "lat": 38.106422,
-      "lon": -0.661299,
-      "event": "roadworks",
-      "description": "",
-      "road": "N-332",
-      "direction": "",
-      "municipality": "San Fulgencio",
-      "province": "Alacant/Alicante",
-      "severity": "",
-      "startTime": "2026-11-22T19:26:37.000+01:00"
-    },
-    {
-      "id": "25755843-1-0",
       "lat": 38.106422,
       "lon": -0.661299,
       "event": "roadworks",
@@ -6700,7 +6674,7 @@
       "startTime": "2026-11-22T19:26:05.000+01:00"
     },
     {
-      "id": "25755843-1-1",
+      "id": "25755843-0-1",
       "lat": 38.11467,
       "lon": -0.65738046,
       "event": "roadworks",
@@ -6713,9 +6687,35 @@
       "startTime": "2026-11-22T19:26:05.000+01:00"
     },
     {
+      "id": "25755843-1-0",
+      "lat": 38.11466,
+      "lon": -0.65738523,
+      "event": "roadworks",
+      "description": "",
+      "road": "N-332",
+      "direction": "",
+      "municipality": "San Fulgencio",
+      "province": "Alacant/Alicante",
+      "severity": "",
+      "startTime": "2026-11-22T19:26:37.000+01:00"
+    },
+    {
+      "id": "25755843-1-1",
+      "lat": 38.106422,
+      "lon": -0.661299,
+      "event": "roadworks",
+      "description": "",
+      "road": "N-332",
+      "direction": "",
+      "municipality": "San Fulgencio",
+      "province": "Alacant/Alicante",
+      "severity": "",
+      "startTime": "2026-11-22T19:26:37.000+01:00"
+    },
+    {
       "id": "25761188-0-0",
-      "lat": 36.755478,
-      "lon": -5.431392,
+      "lat": 36.75552,
+      "lon": -5.429202,
       "event": "roadworks",
       "description": "",
       "road": "A-372",
@@ -6723,36 +6723,10 @@
       "municipality": "Grazalema",
       "province": "Cádiz",
       "severity": "",
-      "startTime": "2026-11-20T13:52:11.000+01:00"
+      "startTime": "2026-11-20T13:52:08.000+01:00"
     },
     {
       "id": "25761188-0-1",
-      "lat": 36.75552,
-      "lon": -5.429202,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-372",
-      "direction": "",
-      "municipality": "Grazalema",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-11-20T13:52:11.000+01:00"
-    },
-    {
-      "id": "25761188-1-0",
-      "lat": 36.75552,
-      "lon": -5.429202,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-372",
-      "direction": "",
-      "municipality": "Grazalema",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-11-20T13:52:08.000+01:00"
-    },
-    {
-      "id": "25761188-1-1",
       "lat": 36.755478,
       "lon": -5.431392,
       "event": "roadworks",
@@ -6763,6 +6737,32 @@
       "province": "Cádiz",
       "severity": "",
       "startTime": "2026-11-20T13:52:08.000+01:00"
+    },
+    {
+      "id": "25761188-1-0",
+      "lat": 36.755478,
+      "lon": -5.431392,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-372",
+      "direction": "",
+      "municipality": "Grazalema",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-11-20T13:52:11.000+01:00"
+    },
+    {
+      "id": "25761188-1-1",
+      "lat": 36.75552,
+      "lon": -5.429202,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-372",
+      "direction": "",
+      "municipality": "Grazalema",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-11-20T13:52:11.000+01:00"
     },
     {
       "id": "25764110-0-0",
@@ -6883,8 +6883,8 @@
     },
     {
       "id": "25773198-0-0",
-      "lat": 36.048416,
-      "lon": -5.556255,
+      "lat": 36.056503,
+      "lon": -5.54803,
       "event": "roadworks",
       "description": "",
       "road": "N-340",
@@ -6892,36 +6892,10 @@
       "municipality": "Tarifa",
       "province": "Cádiz",
       "severity": "",
-      "startTime": "2026-11-19T15:46:52.000+01:00"
+      "startTime": "2026-11-19T15:46:44.000+01:00"
     },
     {
       "id": "25773198-0-1",
-      "lat": 36.056503,
-      "lon": -5.54803,
-      "event": "roadworks",
-      "description": "",
-      "road": "N-340",
-      "direction": "",
-      "municipality": "Tarifa",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-11-19T15:46:52.000+01:00"
-    },
-    {
-      "id": "25773198-1-0",
-      "lat": 36.056503,
-      "lon": -5.54803,
-      "event": "roadworks",
-      "description": "",
-      "road": "N-340",
-      "direction": "",
-      "municipality": "Tarifa",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-11-19T15:46:44.000+01:00"
-    },
-    {
-      "id": "25773198-1-1",
       "lat": 36.048416,
       "lon": -5.556255,
       "event": "roadworks",
@@ -6934,9 +6908,35 @@
       "startTime": "2026-11-19T15:46:44.000+01:00"
     },
     {
+      "id": "25773198-1-0",
+      "lat": 36.048416,
+      "lon": -5.556255,
+      "event": "roadworks",
+      "description": "",
+      "road": "N-340",
+      "direction": "",
+      "municipality": "Tarifa",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-11-19T15:46:52.000+01:00"
+    },
+    {
+      "id": "25773198-1-1",
+      "lat": 36.056503,
+      "lon": -5.54803,
+      "event": "roadworks",
+      "description": "",
+      "road": "N-340",
+      "direction": "",
+      "municipality": "Tarifa",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-11-19T15:46:52.000+01:00"
+    },
+    {
       "id": "25780709-0-0",
-      "lat": 38.36689,
-      "lon": -5.356053,
+      "lat": 38.36899,
+      "lon": -5.353883,
       "event": "roadworks",
       "description": "",
       "road": "CO-8405",
@@ -6944,36 +6944,10 @@
       "municipality": "La Granjuela",
       "province": "Córdoba",
       "severity": "highest",
-      "startTime": "2026-12-02T14:04:12.000+01:00"
+      "startTime": "2026-12-02T14:04:09.000+01:00"
     },
     {
       "id": "25780709-0-1",
-      "lat": 38.36899,
-      "lon": -5.353883,
-      "event": "roadworks",
-      "description": "",
-      "road": "CO-8405",
-      "direction": "",
-      "municipality": "La Granjuela",
-      "province": "Córdoba",
-      "severity": "highest",
-      "startTime": "2026-12-02T14:04:12.000+01:00"
-    },
-    {
-      "id": "25780709-1-0",
-      "lat": 38.36899,
-      "lon": -5.353883,
-      "event": "roadworks",
-      "description": "",
-      "road": "CO-8405",
-      "direction": "",
-      "municipality": "La Granjuela",
-      "province": "Córdoba",
-      "severity": "highest",
-      "startTime": "2026-12-02T14:04:09.000+01:00"
-    },
-    {
-      "id": "25780709-1-1",
       "lat": 38.36689,
       "lon": -5.356053,
       "event": "roadworks",
@@ -6984,6 +6958,32 @@
       "province": "Córdoba",
       "severity": "highest",
       "startTime": "2026-12-02T14:04:09.000+01:00"
+    },
+    {
+      "id": "25780709-1-0",
+      "lat": 38.36689,
+      "lon": -5.356053,
+      "event": "roadworks",
+      "description": "",
+      "road": "CO-8405",
+      "direction": "",
+      "municipality": "La Granjuela",
+      "province": "Córdoba",
+      "severity": "highest",
+      "startTime": "2026-12-02T14:04:12.000+01:00"
+    },
+    {
+      "id": "25780709-1-1",
+      "lat": 38.36899,
+      "lon": -5.353883,
+      "event": "roadworks",
+      "description": "",
+      "road": "CO-8405",
+      "direction": "",
+      "municipality": "La Granjuela",
+      "province": "Córdoba",
+      "severity": "highest",
+      "startTime": "2026-12-02T14:04:12.000+01:00"
     },
     {
       "id": "25793125-0-0",
@@ -7065,32 +7065,6 @@
     },
     {
       "id": "25880419-0-0",
-      "lat": 38.21758,
-      "lon": -0.8172244,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-7",
-      "direction": "",
-      "municipality": "Crevillent",
-      "province": "Alacant/Alicante",
-      "severity": "",
-      "startTime": "2026-11-23T14:49:25.000+01:00"
-    },
-    {
-      "id": "25880419-0-1",
-      "lat": 38.19492,
-      "lon": -0.8376932,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-7",
-      "direction": "",
-      "municipality": "Crevillent",
-      "province": "Alacant/Alicante",
-      "severity": "",
-      "startTime": "2026-11-23T14:49:25.000+01:00"
-    },
-    {
-      "id": "25880419-1-0",
       "lat": 38.19492,
       "lon": -0.8376932,
       "event": "roadworks",
@@ -7103,7 +7077,7 @@
       "startTime": "2026-11-23T14:49:22.000+01:00"
     },
     {
-      "id": "25880419-1-1",
+      "id": "25880419-0-1",
       "lat": 38.217655,
       "lon": -0.817286,
       "event": "roadworks",
@@ -7116,6 +7090,32 @@
       "startTime": "2026-11-23T14:49:22.000+01:00"
     },
     {
+      "id": "25880419-1-0",
+      "lat": 38.21758,
+      "lon": -0.8172244,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-7",
+      "direction": "",
+      "municipality": "Crevillent",
+      "province": "Alacant/Alicante",
+      "severity": "",
+      "startTime": "2026-11-23T14:49:25.000+01:00"
+    },
+    {
+      "id": "25880419-1-1",
+      "lat": 38.19492,
+      "lon": -0.8376932,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-7",
+      "direction": "",
+      "municipality": "Crevillent",
+      "province": "Alacant/Alicante",
+      "severity": "",
+      "startTime": "2026-11-23T14:49:25.000+01:00"
+    },
+    {
       "id": "25892005-0-0",
       "lat": 37.975025,
       "lon": -1.2059405,
@@ -7126,7 +7126,7 @@
       "municipality": "Alcantarilla",
       "province": "Murcia",
       "severity": "",
-      "startTime": "2026-11-24T08:24:54.000+01:00"
+      "startTime": "2026-11-24T08:24:31.000+01:00"
     },
     {
       "id": "25892005-0-1",
@@ -7139,23 +7139,10 @@
       "municipality": "Alcantarilla",
       "province": "Murcia",
       "severity": "",
-      "startTime": "2026-11-24T08:24:54.000+01:00"
-    },
-    {
-      "id": "25892005-1-0",
-      "lat": 37.975025,
-      "lon": -1.2059405,
-      "event": "roadworks",
-      "description": "",
-      "road": "RM-560",
-      "direction": "",
-      "municipality": "Alcantarilla",
-      "province": "Murcia",
-      "severity": "",
       "startTime": "2026-11-24T08:24:31.000+01:00"
     },
     {
-      "id": "25892005-1-1",
+      "id": "25892005-1-0",
       "lat": 37.975346,
       "lon": -1.2047402,
       "event": "roadworks",
@@ -7165,7 +7152,20 @@
       "municipality": "Alcantarilla",
       "province": "Murcia",
       "severity": "",
-      "startTime": "2026-11-24T08:24:31.000+01:00"
+      "startTime": "2026-11-24T08:24:42.000+01:00"
+    },
+    {
+      "id": "25892005-1-1",
+      "lat": 37.975025,
+      "lon": -1.2059405,
+      "event": "roadworks",
+      "description": "",
+      "road": "RM-560",
+      "direction": "",
+      "municipality": "Alcantarilla",
+      "province": "Murcia",
+      "severity": "",
+      "startTime": "2026-11-24T08:24:42.000+01:00"
     },
     {
       "id": "25892005-2-0",
@@ -7178,7 +7178,7 @@
       "municipality": "Alcantarilla",
       "province": "Murcia",
       "severity": "",
-      "startTime": "2026-11-24T08:24:42.000+01:00"
+      "startTime": "2026-11-24T08:24:49.000+01:00"
     },
     {
       "id": "25892005-2-1",
@@ -7191,23 +7191,10 @@
       "municipality": "Alcantarilla",
       "province": "Murcia",
       "severity": "",
-      "startTime": "2026-11-24T08:24:42.000+01:00"
-    },
-    {
-      "id": "25892005-3-0",
-      "lat": 37.975346,
-      "lon": -1.2047402,
-      "event": "roadworks",
-      "description": "",
-      "road": "RM-560",
-      "direction": "",
-      "municipality": "Alcantarilla",
-      "province": "Murcia",
-      "severity": "",
       "startTime": "2026-11-24T08:24:49.000+01:00"
     },
     {
-      "id": "25892005-3-1",
+      "id": "25892005-3-0",
       "lat": 37.975025,
       "lon": -1.2059405,
       "event": "roadworks",
@@ -7217,7 +7204,20 @@
       "municipality": "Alcantarilla",
       "province": "Murcia",
       "severity": "",
-      "startTime": "2026-11-24T08:24:49.000+01:00"
+      "startTime": "2026-11-24T08:24:54.000+01:00"
+    },
+    {
+      "id": "25892005-3-1",
+      "lat": 37.975346,
+      "lon": -1.2047402,
+      "event": "roadworks",
+      "description": "",
+      "road": "RM-560",
+      "direction": "",
+      "municipality": "Alcantarilla",
+      "province": "Murcia",
+      "severity": "",
+      "startTime": "2026-11-24T08:24:54.000+01:00"
     },
     {
       "id": "25908831-0-0",
@@ -7598,8 +7598,8 @@
     },
     {
       "id": "26013258-0-0",
-      "lat": 38.104992,
-      "lon": -1.8541718,
+      "lat": 38.104233,
+      "lon": -1.8583455,
       "event": "roadworks",
       "description": "",
       "road": "RM-517",
@@ -7607,36 +7607,10 @@
       "municipality": "Caravaca de la Cruz",
       "province": "Murcia",
       "severity": "",
-      "startTime": "2026-12-10T18:35:36.000+01:00"
+      "startTime": "2026-12-10T18:35:29.000+01:00"
     },
     {
       "id": "26013258-0-1",
-      "lat": 38.104233,
-      "lon": -1.8583455,
-      "event": "roadworks",
-      "description": "",
-      "road": "RM-517",
-      "direction": "",
-      "municipality": "Caravaca de la Cruz",
-      "province": "Murcia",
-      "severity": "",
-      "startTime": "2026-12-10T18:35:36.000+01:00"
-    },
-    {
-      "id": "26013258-1-0",
-      "lat": 38.104233,
-      "lon": -1.8583455,
-      "event": "roadworks",
-      "description": "",
-      "road": "RM-517",
-      "direction": "",
-      "municipality": "Caravaca de la Cruz",
-      "province": "Murcia",
-      "severity": "",
-      "startTime": "2026-12-10T18:35:29.000+01:00"
-    },
-    {
-      "id": "26013258-1-1",
       "lat": 38.104992,
       "lon": -1.8541718,
       "event": "roadworks",
@@ -7649,9 +7623,35 @@
       "startTime": "2026-12-10T18:35:29.000+01:00"
     },
     {
+      "id": "26013258-1-0",
+      "lat": 38.104992,
+      "lon": -1.8541718,
+      "event": "roadworks",
+      "description": "",
+      "road": "RM-517",
+      "direction": "",
+      "municipality": "Caravaca de la Cruz",
+      "province": "Murcia",
+      "severity": "",
+      "startTime": "2026-12-10T18:35:36.000+01:00"
+    },
+    {
+      "id": "26013258-1-1",
+      "lat": 38.104233,
+      "lon": -1.8583455,
+      "event": "roadworks",
+      "description": "",
+      "road": "RM-517",
+      "direction": "",
+      "municipality": "Caravaca de la Cruz",
+      "province": "Murcia",
+      "severity": "",
+      "startTime": "2026-12-10T18:35:36.000+01:00"
+    },
+    {
       "id": "26016089-0-0",
-      "lat": 42.771336,
-      "lon": -4.272231,
+      "lat": 42.785645,
+      "lon": -4.266556,
       "event": "roadworks",
       "description": "",
       "road": "N-611",
@@ -7659,36 +7659,10 @@
       "municipality": "Aguilar de Campoo",
       "province": "Palencia",
       "severity": "highest",
-      "startTime": "2026-12-01T08:26:10.000+01:00"
+      "startTime": "2026-12-01T08:26:05.000+01:00"
     },
     {
       "id": "26016089-0-1",
-      "lat": 42.785645,
-      "lon": -4.266556,
-      "event": "roadworks",
-      "description": "",
-      "road": "N-611",
-      "direction": "",
-      "municipality": "Aguilar de Campoo",
-      "province": "Palencia",
-      "severity": "highest",
-      "startTime": "2026-12-01T08:26:10.000+01:00"
-    },
-    {
-      "id": "26016089-1-0",
-      "lat": 42.785645,
-      "lon": -4.266556,
-      "event": "roadworks",
-      "description": "",
-      "road": "N-611",
-      "direction": "",
-      "municipality": "Aguilar de Campoo",
-      "province": "Palencia",
-      "severity": "highest",
-      "startTime": "2026-12-01T08:26:05.000+01:00"
-    },
-    {
-      "id": "26016089-1-1",
       "lat": 42.771336,
       "lon": -4.272231,
       "event": "roadworks",
@@ -7699,6 +7673,32 @@
       "province": "Palencia",
       "severity": "highest",
       "startTime": "2026-12-01T08:26:05.000+01:00"
+    },
+    {
+      "id": "26016089-1-0",
+      "lat": 42.771336,
+      "lon": -4.272231,
+      "event": "roadworks",
+      "description": "",
+      "road": "N-611",
+      "direction": "",
+      "municipality": "Aguilar de Campoo",
+      "province": "Palencia",
+      "severity": "highest",
+      "startTime": "2026-12-01T08:26:10.000+01:00"
+    },
+    {
+      "id": "26016089-1-1",
+      "lat": 42.785645,
+      "lon": -4.266556,
+      "event": "roadworks",
+      "description": "",
+      "road": "N-611",
+      "direction": "",
+      "municipality": "Aguilar de Campoo",
+      "province": "Palencia",
+      "severity": "highest",
+      "startTime": "2026-12-01T08:26:10.000+01:00"
     },
     {
       "id": "26027711-0-0",
@@ -7910,32 +7910,6 @@
     },
     {
       "id": "26174801-0-0",
-      "lat": 39.445755,
-      "lon": -6.412915,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-66",
-      "direction": "",
-      "municipality": "Cáceres",
-      "province": "Cáceres",
-      "severity": "",
-      "startTime": "2026-12-04T09:49:14.000+01:00"
-    },
-    {
-      "id": "26174801-0-1",
-      "lat": 39.417366,
-      "lon": -6.4017253,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-66",
-      "direction": "",
-      "municipality": "Cáceres",
-      "province": "Cáceres",
-      "severity": "",
-      "startTime": "2026-12-04T09:49:14.000+01:00"
-    },
-    {
-      "id": "26174801-1-0",
       "lat": 39.41735,
       "lon": -6.4019465,
       "event": "roadworks",
@@ -7948,7 +7922,7 @@
       "startTime": "2026-12-04T09:49:05.000+01:00"
     },
     {
-      "id": "26174801-1-1",
+      "id": "26174801-0-1",
       "lat": 39.445717,
       "lon": -6.4131975,
       "event": "roadworks",
@@ -7959,6 +7933,32 @@
       "province": "Cáceres",
       "severity": "",
       "startTime": "2026-12-04T09:49:05.000+01:00"
+    },
+    {
+      "id": "26174801-1-0",
+      "lat": 39.445755,
+      "lon": -6.412915,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-66",
+      "direction": "",
+      "municipality": "Cáceres",
+      "province": "Cáceres",
+      "severity": "",
+      "startTime": "2026-12-04T09:49:14.000+01:00"
+    },
+    {
+      "id": "26174801-1-1",
+      "lat": 39.417366,
+      "lon": -6.4017253,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-66",
+      "direction": "",
+      "municipality": "Cáceres",
+      "province": "Cáceres",
+      "severity": "",
+      "startTime": "2026-12-04T09:49:14.000+01:00"
     },
     {
       "id": "26202738-0-0",
@@ -8040,45 +8040,19 @@
     },
     {
       "id": "26205958-0-0",
-      "lat": 37.772205,
-      "lon": -5.4281573,
+      "lat": 37.721657,
+      "lon": -5.4892654,
       "event": "roadworks",
       "description": "",
       "road": "SE-6102",
       "direction": "",
-      "municipality": "La Puebla de los Infantes",
+      "municipality": "Lora del Río",
       "province": "Sevilla",
       "severity": "highest",
-      "startTime": "2026-12-09T07:11:54.000+01:00"
+      "startTime": "2026-12-09T07:12:07.000+01:00"
     },
     {
       "id": "26205958-0-1",
-      "lat": 37.721657,
-      "lon": -5.4892654,
-      "event": "roadworks",
-      "description": "",
-      "road": "SE-6102",
-      "direction": "",
-      "municipality": "La Puebla de los Infantes",
-      "province": "Sevilla",
-      "severity": "highest",
-      "startTime": "2026-12-09T07:11:54.000+01:00"
-    },
-    {
-      "id": "26205958-1-0",
-      "lat": 37.721657,
-      "lon": -5.4892654,
-      "event": "roadworks",
-      "description": "",
-      "road": "SE-6102",
-      "direction": "",
-      "municipality": "Lora del Río",
-      "province": "Sevilla",
-      "severity": "highest",
-      "startTime": "2026-12-09T07:12:07.000+01:00"
-    },
-    {
-      "id": "26205958-1-1",
       "lat": 37.772205,
       "lon": -5.4281573,
       "event": "roadworks",
@@ -8089,6 +8063,32 @@
       "province": "Sevilla",
       "severity": "highest",
       "startTime": "2026-12-09T07:12:07.000+01:00"
+    },
+    {
+      "id": "26205958-1-0",
+      "lat": 37.772205,
+      "lon": -5.4281573,
+      "event": "roadworks",
+      "description": "",
+      "road": "SE-6102",
+      "direction": "",
+      "municipality": "La Puebla de los Infantes",
+      "province": "Sevilla",
+      "severity": "highest",
+      "startTime": "2026-12-09T07:11:54.000+01:00"
+    },
+    {
+      "id": "26205958-1-1",
+      "lat": 37.721657,
+      "lon": -5.4892654,
+      "event": "roadworks",
+      "description": "",
+      "road": "SE-6102",
+      "direction": "",
+      "municipality": "La Puebla de los Infantes",
+      "province": "Sevilla",
+      "severity": "highest",
+      "startTime": "2026-12-09T07:11:54.000+01:00"
     },
     {
       "id": "26207983-0-0",
@@ -8196,45 +8196,19 @@
     },
     {
       "id": "26242386-0-0",
-      "lat": 36.75796,
-      "lon": -5.17907,
+      "lat": 36.729557,
+      "lon": -5.233712,
       "event": "roadworks",
       "description": "",
       "road": "MA-7401",
       "direction": "",
-      "municipality": "Ronda",
+      "municipality": "Benaoján",
       "province": "Málaga",
       "severity": "",
-      "startTime": "2026-12-21T13:48:53.000+01:00"
+      "startTime": "2026-12-21T13:48:51.000+01:00"
     },
     {
       "id": "26242386-0-1",
-      "lat": 36.71541,
-      "lon": -5.2438745,
-      "event": "roadworks",
-      "description": "",
-      "road": "MA-7401",
-      "direction": "",
-      "municipality": "Ronda",
-      "province": "Málaga",
-      "severity": "",
-      "startTime": "2026-12-21T13:48:53.000+01:00"
-    },
-    {
-      "id": "26242386-1-0",
-      "lat": 36.729557,
-      "lon": -5.233712,
-      "event": "roadworks",
-      "description": "",
-      "road": "MA-7401",
-      "direction": "",
-      "municipality": "Benaoján",
-      "province": "Málaga",
-      "severity": "",
-      "startTime": "2026-12-21T13:48:51.000+01:00"
-    },
-    {
-      "id": "26242386-1-1",
       "lat": 36.733715,
       "lon": -5.229841,
       "event": "roadworks",
@@ -8247,7 +8221,7 @@
       "startTime": "2026-12-21T13:48:51.000+01:00"
     },
     {
-      "id": "26242386-2-0",
+      "id": "26242386-1-0",
       "lat": 36.71541,
       "lon": -5.2438745,
       "event": "roadworks",
@@ -8260,7 +8234,7 @@
       "startTime": "2026-12-21T13:48:43.000+01:00"
     },
     {
-      "id": "26242386-2-1",
+      "id": "26242386-1-1",
       "lat": 36.75796,
       "lon": -5.17907,
       "event": "roadworks",
@@ -8273,7 +8247,7 @@
       "startTime": "2026-12-21T13:48:43.000+01:00"
     },
     {
-      "id": "26242386-3-0",
+      "id": "26242386-2-0",
       "lat": 36.733715,
       "lon": -5.229841,
       "event": "roadworks",
@@ -8286,7 +8260,7 @@
       "startTime": "2026-12-21T13:48:47.000+01:00"
     },
     {
-      "id": "26242386-3-1",
+      "id": "26242386-2-1",
       "lat": 36.729557,
       "lon": -5.233712,
       "event": "roadworks",
@@ -8297,6 +8271,32 @@
       "province": "Málaga",
       "severity": "",
       "startTime": "2026-12-21T13:48:47.000+01:00"
+    },
+    {
+      "id": "26242386-3-0",
+      "lat": 36.75796,
+      "lon": -5.17907,
+      "event": "roadworks",
+      "description": "",
+      "road": "MA-7401",
+      "direction": "",
+      "municipality": "Ronda",
+      "province": "Málaga",
+      "severity": "",
+      "startTime": "2026-12-21T13:48:53.000+01:00"
+    },
+    {
+      "id": "26242386-3-1",
+      "lat": 36.71541,
+      "lon": -5.2438745,
+      "event": "roadworks",
+      "description": "",
+      "road": "MA-7401",
+      "direction": "",
+      "municipality": "Ronda",
+      "province": "Málaga",
+      "severity": "",
+      "startTime": "2026-12-21T13:48:53.000+01:00"
     },
     {
       "id": "26242387-0-0",
@@ -8560,8 +8560,8 @@
     },
     {
       "id": "26406652-0-0",
-      "lat": 38.92064,
-      "lon": -0.14952455,
+      "lat": 38.920647,
+      "lon": -0.13634086,
       "event": "roadworks",
       "description": "",
       "road": "CV-683",
@@ -8569,36 +8569,10 @@
       "municipality": "la Font d'en Carròs",
       "province": "València/Valencia",
       "severity": "",
-      "startTime": "2026-12-14T11:50:31.000+01:00"
+      "startTime": "2026-12-14T11:50:41.000+01:00"
     },
     {
       "id": "26406652-0-1",
-      "lat": 38.920647,
-      "lon": -0.13634086,
-      "event": "roadworks",
-      "description": "",
-      "road": "CV-683",
-      "direction": "",
-      "municipality": "la Font d'en Carròs",
-      "province": "València/Valencia",
-      "severity": "",
-      "startTime": "2026-12-14T11:50:31.000+01:00"
-    },
-    {
-      "id": "26406652-1-0",
-      "lat": 38.920647,
-      "lon": -0.13634086,
-      "event": "roadworks",
-      "description": "",
-      "road": "CV-683",
-      "direction": "",
-      "municipality": "la Font d'en Carròs",
-      "province": "València/Valencia",
-      "severity": "",
-      "startTime": "2026-12-14T11:50:41.000+01:00"
-    },
-    {
-      "id": "26406652-1-1",
       "lat": 38.92064,
       "lon": -0.14952455,
       "event": "roadworks",
@@ -8609,6 +8583,32 @@
       "province": "València/Valencia",
       "severity": "",
       "startTime": "2026-12-14T11:50:41.000+01:00"
+    },
+    {
+      "id": "26406652-1-0",
+      "lat": 38.92064,
+      "lon": -0.14952455,
+      "event": "roadworks",
+      "description": "",
+      "road": "CV-683",
+      "direction": "",
+      "municipality": "la Font d'en Carròs",
+      "province": "València/Valencia",
+      "severity": "",
+      "startTime": "2026-12-14T11:50:31.000+01:00"
+    },
+    {
+      "id": "26406652-1-1",
+      "lat": 38.920647,
+      "lon": -0.13634086,
+      "event": "roadworks",
+      "description": "",
+      "road": "CV-683",
+      "direction": "",
+      "municipality": "la Font d'en Carròs",
+      "province": "València/Valencia",
+      "severity": "",
+      "startTime": "2026-12-14T11:50:31.000+01:00"
     },
     {
       "id": "26415490-0-0",
@@ -8664,8 +8664,8 @@
     },
     {
       "id": "26426553-0-0",
-      "lat": 36.75622,
-      "lon": -5.4051995,
+      "lat": 36.756626,
+      "lon": -5.4152484,
       "event": "roadworks",
       "description": "",
       "road": "A-372",
@@ -8673,36 +8673,10 @@
       "municipality": "Grazalema",
       "province": "Cádiz",
       "severity": "",
-      "startTime": "2026-12-14T08:33:21.000+01:00"
+      "startTime": "2026-12-14T08:33:19.000+01:00"
     },
     {
       "id": "26426553-0-1",
-      "lat": 36.756626,
-      "lon": -5.4152484,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-372",
-      "direction": "",
-      "municipality": "Grazalema",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-12-14T08:33:21.000+01:00"
-    },
-    {
-      "id": "26426553-1-0",
-      "lat": 36.756626,
-      "lon": -5.4152484,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-372",
-      "direction": "",
-      "municipality": "Grazalema",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-12-14T08:33:19.000+01:00"
-    },
-    {
-      "id": "26426553-1-1",
       "lat": 36.75622,
       "lon": -5.4051995,
       "event": "roadworks",
@@ -8713,6 +8687,32 @@
       "province": "Cádiz",
       "severity": "",
       "startTime": "2026-12-14T08:33:19.000+01:00"
+    },
+    {
+      "id": "26426553-1-0",
+      "lat": 36.75622,
+      "lon": -5.4051995,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-372",
+      "direction": "",
+      "municipality": "Grazalema",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-12-14T08:33:21.000+01:00"
+    },
+    {
+      "id": "26426553-1-1",
+      "lat": 36.756626,
+      "lon": -5.4152484,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-372",
+      "direction": "",
+      "municipality": "Grazalema",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-12-14T08:33:21.000+01:00"
     },
     {
       "id": "26465456-0-0",
@@ -8794,8 +8794,8 @@
     },
     {
       "id": "26484105-0-0",
-      "lat": 36.25568,
-      "lon": -5.968126,
+      "lat": 36.25287,
+      "lon": -5.98125,
       "event": "roadworks",
       "description": "",
       "road": "A-2229",
@@ -8803,36 +8803,10 @@
       "municipality": "Vejer de la Frontera",
       "province": "Cádiz",
       "severity": "",
-      "startTime": "2026-12-14T09:34:40.000+01:00"
+      "startTime": "2026-12-14T09:34:43.000+01:00"
     },
     {
       "id": "26484105-0-1",
-      "lat": 36.25287,
-      "lon": -5.98125,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-2229",
-      "direction": "",
-      "municipality": "Vejer de la Frontera",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-12-14T09:34:40.000+01:00"
-    },
-    {
-      "id": "26484105-1-0",
-      "lat": 36.25287,
-      "lon": -5.98125,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-2229",
-      "direction": "",
-      "municipality": "Vejer de la Frontera",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-12-14T09:34:43.000+01:00"
-    },
-    {
-      "id": "26484105-1-1",
       "lat": 36.25568,
       "lon": -5.968126,
       "event": "roadworks",
@@ -8843,6 +8817,32 @@
       "province": "Cádiz",
       "severity": "",
       "startTime": "2026-12-14T09:34:43.000+01:00"
+    },
+    {
+      "id": "26484105-1-0",
+      "lat": 36.25568,
+      "lon": -5.968126,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-2229",
+      "direction": "",
+      "municipality": "Vejer de la Frontera",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-12-14T09:34:40.000+01:00"
+    },
+    {
+      "id": "26484105-1-1",
+      "lat": 36.25287,
+      "lon": -5.98125,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-2229",
+      "direction": "",
+      "municipality": "Vejer de la Frontera",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-12-14T09:34:40.000+01:00"
     },
     {
       "id": "26518679-0-0",
@@ -8898,19 +8898,6 @@
     },
     {
       "id": "26525952-1-0",
-      "lat": 37.44848,
-      "lon": -6.5729647,
-      "event": "roadworks",
-      "description": "",
-      "road": "HU-4103",
-      "direction": "",
-      "municipality": "La Palma del Condado",
-      "province": "Huelva",
-      "severity": "",
-      "startTime": "2026-12-16T13:30:13.000+01:00"
-    },
-    {
-      "id": "26525952-1-1",
       "lat": 37.452106,
       "lon": -6.563907,
       "event": "roadworks",
@@ -8920,7 +8907,20 @@
       "municipality": "La Palma del Condado",
       "province": "Huelva",
       "severity": "",
-      "startTime": "2026-12-16T13:30:13.000+01:00"
+      "startTime": "2026-12-16T13:29:30.000+01:00"
+    },
+    {
+      "id": "26525952-1-1",
+      "lat": 37.44848,
+      "lon": -6.5729647,
+      "event": "roadworks",
+      "description": "",
+      "road": "HU-4103",
+      "direction": "",
+      "municipality": "La Palma del Condado",
+      "province": "Huelva",
+      "severity": "",
+      "startTime": "2026-12-16T13:29:30.000+01:00"
     },
     {
       "id": "26525952-2-0",
@@ -8950,19 +8950,6 @@
     },
     {
       "id": "26525952-3-0",
-      "lat": 37.452106,
-      "lon": -6.563907,
-      "event": "roadworks",
-      "description": "",
-      "road": "HU-4103",
-      "direction": "",
-      "municipality": "La Palma del Condado",
-      "province": "Huelva",
-      "severity": "",
-      "startTime": "2026-12-16T13:29:30.000+01:00"
-    },
-    {
-      "id": "26525952-3-1",
       "lat": 37.44848,
       "lon": -6.5729647,
       "event": "roadworks",
@@ -8972,7 +8959,20 @@
       "municipality": "La Palma del Condado",
       "province": "Huelva",
       "severity": "",
-      "startTime": "2026-12-16T13:29:30.000+01:00"
+      "startTime": "2026-12-16T13:30:13.000+01:00"
+    },
+    {
+      "id": "26525952-3-1",
+      "lat": 37.452106,
+      "lon": -6.563907,
+      "event": "roadworks",
+      "description": "",
+      "road": "HU-4103",
+      "direction": "",
+      "municipality": "La Palma del Condado",
+      "province": "Huelva",
+      "severity": "",
+      "startTime": "2026-12-16T13:30:13.000+01:00"
     },
     {
       "id": "26548155-0-0",
@@ -9080,32 +9080,6 @@
     },
     {
       "id": "26556345-0-0",
-      "lat": 40.321865,
-      "lon": -3.782475,
-      "event": "roadworks",
-      "description": "",
-      "road": "M-406",
-      "direction": "",
-      "municipality": "Leganés",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-19T09:45:25.000+01:00"
-    },
-    {
-      "id": "26556345-0-1",
-      "lat": 40.31707,
-      "lon": -3.775685,
-      "event": "roadworks",
-      "description": "",
-      "road": "M-406",
-      "direction": "",
-      "municipality": "Leganés",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-19T09:45:25.000+01:00"
-    },
-    {
-      "id": "26556345-1-0",
       "lat": 40.31697,
       "lon": -3.7757246,
       "event": "roadworks",
@@ -9118,7 +9092,7 @@
       "startTime": "2026-12-19T09:45:15.000+01:00"
     },
     {
-      "id": "26556345-1-1",
+      "id": "26556345-0-1",
       "lat": 40.321865,
       "lon": -3.782475,
       "event": "roadworks",
@@ -9129,6 +9103,32 @@
       "province": "Madrid",
       "severity": "",
       "startTime": "2026-12-19T09:45:15.000+01:00"
+    },
+    {
+      "id": "26556345-1-0",
+      "lat": 40.321865,
+      "lon": -3.782475,
+      "event": "roadworks",
+      "description": "",
+      "road": "M-406",
+      "direction": "",
+      "municipality": "Leganés",
+      "province": "Madrid",
+      "severity": "",
+      "startTime": "2026-12-19T09:45:25.000+01:00"
+    },
+    {
+      "id": "26556345-1-1",
+      "lat": 40.31707,
+      "lon": -3.775685,
+      "event": "roadworks",
+      "description": "",
+      "road": "M-406",
+      "direction": "",
+      "municipality": "Leganés",
+      "province": "Madrid",
+      "severity": "",
+      "startTime": "2026-12-19T09:45:25.000+01:00"
     },
     {
       "id": "26562999-0-0",
@@ -9184,8 +9184,8 @@
     },
     {
       "id": "26584261-0-0",
-      "lat": 37.297874,
-      "lon": -5.38845,
+      "lat": 37.289364,
+      "lon": -5.375342,
       "event": "roadworks",
       "description": "",
       "road": "A-380",
@@ -9193,36 +9193,10 @@
       "municipality": "Marchena",
       "province": "Sevilla",
       "severity": "highest",
-      "startTime": "2026-12-18T13:00:18.000+01:00"
+      "startTime": "2026-12-18T13:00:21.000+01:00"
     },
     {
       "id": "26584261-0-1",
-      "lat": 37.289364,
-      "lon": -5.375342,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-380",
-      "direction": "",
-      "municipality": "Marchena",
-      "province": "Sevilla",
-      "severity": "highest",
-      "startTime": "2026-12-18T13:00:18.000+01:00"
-    },
-    {
-      "id": "26584261-1-0",
-      "lat": 37.289364,
-      "lon": -5.375342,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-380",
-      "direction": "",
-      "municipality": "Marchena",
-      "province": "Sevilla",
-      "severity": "highest",
-      "startTime": "2026-12-18T13:00:21.000+01:00"
-    },
-    {
-      "id": "26584261-1-1",
       "lat": 37.297874,
       "lon": -5.38845,
       "event": "roadworks",
@@ -9233,6 +9207,32 @@
       "province": "Sevilla",
       "severity": "highest",
       "startTime": "2026-12-18T13:00:21.000+01:00"
+    },
+    {
+      "id": "26584261-1-0",
+      "lat": 37.297874,
+      "lon": -5.38845,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-380",
+      "direction": "",
+      "municipality": "Marchena",
+      "province": "Sevilla",
+      "severity": "highest",
+      "startTime": "2026-12-18T13:00:18.000+01:00"
+    },
+    {
+      "id": "26584261-1-1",
+      "lat": 37.289364,
+      "lon": -5.375342,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-380",
+      "direction": "",
+      "municipality": "Marchena",
+      "province": "Sevilla",
+      "severity": "highest",
+      "startTime": "2026-12-18T13:00:18.000+01:00"
     },
     {
       "id": "26597155-0-0",
@@ -9262,8 +9262,8 @@
     },
     {
       "id": "26605220-0-0",
-      "lat": 36.759426,
-      "lon": -5.4641447,
+      "lat": 36.758583,
+      "lon": -5.464317,
       "event": "roadworks",
       "description": "",
       "road": "A-372",
@@ -9271,36 +9271,10 @@
       "municipality": "Grazalema",
       "province": "Cádiz",
       "severity": "",
-      "startTime": "2026-12-18T13:23:02.000+01:00"
+      "startTime": "2026-12-18T13:23:04.000+01:00"
     },
     {
       "id": "26605220-0-1",
-      "lat": 36.758583,
-      "lon": -5.464317,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-372",
-      "direction": "",
-      "municipality": "Grazalema",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-12-18T13:23:02.000+01:00"
-    },
-    {
-      "id": "26605220-1-0",
-      "lat": 36.758583,
-      "lon": -5.464317,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-372",
-      "direction": "",
-      "municipality": "Grazalema",
-      "province": "Cádiz",
-      "severity": "",
-      "startTime": "2026-12-18T13:23:04.000+01:00"
-    },
-    {
-      "id": "26605220-1-1",
       "lat": 36.759426,
       "lon": -5.4641447,
       "event": "roadworks",
@@ -9313,9 +9287,35 @@
       "startTime": "2026-12-18T13:23:04.000+01:00"
     },
     {
+      "id": "26605220-1-0",
+      "lat": 36.759426,
+      "lon": -5.4641447,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-372",
+      "direction": "",
+      "municipality": "Grazalema",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-12-18T13:23:02.000+01:00"
+    },
+    {
+      "id": "26605220-1-1",
+      "lat": 36.758583,
+      "lon": -5.464317,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-372",
+      "direction": "",
+      "municipality": "Grazalema",
+      "province": "Cádiz",
+      "severity": "",
+      "startTime": "2026-12-18T13:23:02.000+01:00"
+    },
+    {
       "id": "26610212-0-0",
-      "lat": 40.520153,
-      "lon": -3.6524317,
+      "lat": 40.532837,
+      "lon": -3.6178904,
       "event": "roadworks",
       "description": "",
       "road": "A-1",
@@ -9323,10 +9323,36 @@
       "municipality": "Alcobendas",
       "province": "Madrid",
       "severity": "",
-      "startTime": "2026-12-18T13:00:32.000+01:00"
+      "startTime": "2026-12-18T13:00:23.000+01:00"
     },
     {
       "id": "26610212-0-1",
+      "lat": 40.51128,
+      "lon": -3.6577284,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-1",
+      "direction": "",
+      "municipality": "Alcobendas",
+      "province": "Madrid",
+      "severity": "",
+      "startTime": "2026-12-18T13:00:23.000+01:00"
+    },
+    {
+      "id": "26610212-1-0",
+      "lat": 40.520153,
+      "lon": -3.6524317,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-1",
+      "direction": "",
+      "municipality": "Alcobendas",
+      "province": "Madrid",
+      "severity": "",
+      "startTime": "2026-12-18T13:00:32.000+01:00"
+    },
+    {
+      "id": "26610212-1-1",
       "lat": 40.532257,
       "lon": -3.6205707,
       "event": "roadworks",
@@ -9339,59 +9365,7 @@
       "startTime": "2026-12-18T13:00:32.000+01:00"
     },
     {
-      "id": "26610212-1-0",
-      "lat": 40.532837,
-      "lon": -3.6178904,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-1",
-      "direction": "",
-      "municipality": "Alcobendas",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-18T13:00:23.000+01:00"
-    },
-    {
-      "id": "26610212-1-1",
-      "lat": 40.51128,
-      "lon": -3.6577284,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-1",
-      "direction": "",
-      "municipality": "Alcobendas",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-18T13:00:23.000+01:00"
-    },
-    {
       "id": "26610212-2-0",
-      "lat": 40.532837,
-      "lon": -3.6178904,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-1",
-      "direction": "",
-      "municipality": "Alcobendas",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-18T13:00:08.000+01:00"
-    },
-    {
-      "id": "26610212-2-1",
-      "lat": 40.51128,
-      "lon": -3.6577284,
-      "event": "roadworks",
-      "description": "",
-      "road": "A-1",
-      "direction": "",
-      "municipality": "Alcobendas",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-18T13:00:08.000+01:00"
-    },
-    {
-      "id": "26610212-3-0",
       "lat": 40.520153,
       "lon": -3.6524317,
       "event": "roadworks",
@@ -9404,7 +9378,7 @@
       "startTime": "2026-12-18T13:00:27.000+01:00"
     },
     {
-      "id": "26610212-3-1",
+      "id": "26610212-2-1",
       "lat": 40.532257,
       "lon": -3.6205707,
       "event": "roadworks",
@@ -9415,6 +9389,32 @@
       "province": "Madrid",
       "severity": "",
       "startTime": "2026-12-18T13:00:27.000+01:00"
+    },
+    {
+      "id": "26610212-3-0",
+      "lat": 40.532837,
+      "lon": -3.6178904,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-1",
+      "direction": "",
+      "municipality": "Alcobendas",
+      "province": "Madrid",
+      "severity": "",
+      "startTime": "2026-12-18T13:00:08.000+01:00"
+    },
+    {
+      "id": "26610212-3-1",
+      "lat": 40.51128,
+      "lon": -3.6577284,
+      "event": "roadworks",
+      "description": "",
+      "road": "A-1",
+      "direction": "",
+      "municipality": "Alcobendas",
+      "province": "Madrid",
+      "severity": "",
+      "startTime": "2026-12-18T13:00:08.000+01:00"
     },
     {
       "id": "26631080-0-0",
@@ -10237,53 +10237,53 @@
     },
     {
       "id": "26790152-0-0",
-      "lat": 42.390915,
-      "lon": -3.9935787,
+      "lat": 42.40018,
+      "lon": -4.1567307,
       "event": "Incidencia de tráfico",
       "description": "",
       "road": "A-231",
       "direction": "",
-      "municipality": "Sasamón",
+      "municipality": "Padilla de Abajo",
       "province": "Burgos",
       "severity": "low",
       "startTime": "2026-12-24T02:20:04.000+01:00"
     },
     {
       "id": "26790152-0-1",
-      "lat": 42.50478,
-      "lon": -5.57917,
+      "lat": 42.398655,
+      "lon": -4.4170227,
       "event": "Incidencia de tráfico",
       "description": "",
       "road": "A-231",
       "direction": "",
-      "municipality": "Sasamón",
+      "municipality": "Padilla de Abajo",
       "province": "Burgos",
       "severity": "low",
       "startTime": "2026-12-24T02:20:04.000+01:00"
     },
     {
       "id": "26790344-0-0",
-      "lat": 42.281082,
-      "lon": -5.8846607,
+      "lat": 42.070168,
+      "lon": -5.692002,
       "event": "Incidencia de tráfico",
       "description": "",
       "road": "A-6",
       "direction": "",
-      "municipality": "La Bañeza",
-      "province": "León",
+      "municipality": "Villabrázaro",
+      "province": "Zamora",
       "severity": "low",
       "startTime": "2026-12-24T03:17:38.000+01:00"
     },
     {
       "id": "26790344-0-1",
-      "lat": 41.042736,
-      "lon": -4.6981835,
+      "lat": 41.15953,
+      "lon": -4.796401,
       "event": "Incidencia de tráfico",
       "description": "",
       "road": "A-6",
       "direction": "",
-      "municipality": "La Bañeza",
-      "province": "León",
+      "municipality": "Villabrázaro",
+      "province": "Zamora",
       "severity": "low",
       "startTime": "2026-12-24T03:17:38.000+01:00"
     },
@@ -10366,54 +10366,28 @@
       "startTime": "2026-12-24T13:16:18.000+01:00"
     },
     {
-      "id": "26814855-0-0",
-      "lat": 38.084312,
-      "lon": -3.736807,
-      "event": "accident",
-      "description": "",
-      "road": "A-44",
-      "direction": "",
-      "municipality": "Bailén",
-      "province": "Jaén",
-      "severity": "",
-      "startTime": "2026-12-24T18:02:38.000+01:00"
-    },
-    {
-      "id": "26814855-0-1",
-      "lat": 38.07718,
-      "lon": -3.7362578,
-      "event": "accident",
-      "description": "",
-      "road": "A-44",
-      "direction": "",
-      "municipality": "Bailén",
-      "province": "Jaén",
-      "severity": "",
-      "startTime": "2026-12-24T18:02:38.000+01:00"
-    },
-    {
       "id": "26817069-0-0",
-      "lat": 42.061596,
-      "lon": -5.6718493,
+      "lat": 42.143433,
+      "lon": -5.639547,
       "event": "Incidencia de tráfico",
       "description": "",
       "road": "A-66",
       "direction": "",
-      "municipality": "San Cristóbal de Entreviñas",
-      "province": "Zamora",
+      "municipality": "Villaquejida",
+      "province": "León",
       "severity": "low",
       "startTime": "2026-12-24T19:30:48.000+01:00"
     },
     {
       "id": "26817069-0-1",
-      "lat": 42.55235,
-      "lon": -5.626264,
+      "lat": 42.18551,
+      "lon": -5.6225853,
       "event": "Incidencia de tráfico",
       "description": "",
       "road": "A-66",
       "direction": "",
-      "municipality": "San Cristóbal de Entreviñas",
-      "province": "Zamora",
+      "municipality": "Villaquejida",
+      "province": "León",
       "severity": "low",
       "startTime": "2026-12-24T19:30:48.000+01:00"
     },
@@ -10687,7 +10661,7 @@
       "direction": "",
       "municipality": "Viator",
       "province": "Almería",
-      "severity": "highest",
+      "severity": "",
       "startTime": "2026-12-25T16:04:49.000+01:00"
     },
     {
@@ -10700,7 +10674,7 @@
       "direction": "",
       "municipality": "Viator",
       "province": "Almería",
-      "severity": "highest",
+      "severity": "",
       "startTime": "2026-12-25T16:04:49.000+01:00"
     },
     {
@@ -10713,7 +10687,7 @@
       "direction": "",
       "municipality": "Viator",
       "province": "Almería",
-      "severity": "",
+      "severity": "highest",
       "startTime": "2026-12-25T16:04:49.000+01:00"
     },
     {
@@ -10726,7 +10700,7 @@
       "direction": "",
       "municipality": "Viator",
       "province": "Almería",
-      "severity": "",
+      "severity": "highest",
       "startTime": "2026-12-25T16:04:49.000+01:00"
     },
     {
@@ -10782,111 +10756,46 @@
       "startTime": "2026-12-25T21:50:07.000+01:00"
     },
     {
-      "id": "26837094-0-0",
-      "lat": 40.252857,
-      "lon": -4.0514846,
-      "event": "snowploughs In Use",
+      "id": "26838337-0-0",
+      "lat": 37.378204,
+      "lon": -6.0768433,
+      "event": "vehicle Stuck",
       "description": "",
-      "road": "A-5",
+      "road": "A-49",
       "direction": "",
-      "municipality": "Navalcarnero",
-      "province": "Madrid",
+      "municipality": "Bormujos",
+      "province": "Sevilla",
       "severity": "",
-      "startTime": "2026-12-25T22:39:03.000+01:00"
+      "startTime": "2026-12-26T02:00:01.000+01:00"
     },
     {
-      "id": "26837094-0-1",
-      "lat": 40.375652,
-      "lon": -3.7954545,
-      "event": "snowploughs In Use",
+      "id": "26838495-0-0",
+      "lat": 37.378567,
+      "lon": -5.901898,
+      "event": "vehicle Stuck",
       "description": "",
-      "road": "A-5",
+      "road": "A-8028",
       "direction": "",
-      "municipality": "Navalcarnero",
-      "province": "Madrid",
+      "municipality": "Sevilla",
+      "province": "Sevilla",
       "severity": "",
-      "startTime": "2026-12-25T22:39:03.000+01:00"
+      "startTime": "2026-12-26T02:51:08.000+01:00"
     },
     {
-      "id": "26837103-0-0",
-      "lat": 40.170578,
-      "lon": -3.813732,
-      "event": "snowploughs In Use",
+      "id": "26838600-0-0",
+      "lat": 39.93286,
+      "lon": -0.13477568,
+      "event": "vehicle Stuck",
       "description": "",
-      "road": "A-42",
+      "road": "AP-7",
       "direction": "",
-      "municipality": "Casarrubuelos",
-      "province": "Madrid",
+      "municipality": "Vila-real",
+      "province": "Castelló/Castellón",
       "severity": "",
-      "startTime": "2026-12-25T22:39:50.000+01:00"
+      "startTime": "2026-12-26T03:44:51.000+01:00"
     },
     {
-      "id": "26837103-0-1",
-      "lat": 40.382526,
-      "lon": -3.7185092,
-      "event": "snowploughs In Use",
-      "description": "",
-      "road": "A-42",
-      "direction": "",
-      "municipality": "Casarrubuelos",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-25T22:39:50.000+01:00"
-    },
-    {
-      "id": "26837117-0-0",
-      "lat": 40.463493,
-      "lon": -3.7819612,
-      "event": "snowploughs In Use",
-      "description": "",
-      "road": "A-6",
-      "direction": "",
-      "municipality": "Madrid",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-25T22:40:55.000+01:00"
-    },
-    {
-      "id": "26837117-0-1",
-      "lat": 40.460033,
-      "lon": -3.752312,
-      "event": "snowploughs In Use",
-      "description": "",
-      "road": "A-6",
-      "direction": "",
-      "municipality": "Madrid",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-25T22:40:55.000+01:00"
-    },
-    {
-      "id": "26837256-0-0",
-      "lat": 42.014324,
-      "lon": -5.917018,
-      "event": "Incidencia de tráfico",
-      "description": "",
-      "road": "A-52",
-      "direction": "",
-      "municipality": "Santibáñez de Tera",
-      "province": "Zamora",
-      "severity": "low",
-      "startTime": "2026-12-25T22:55:25.000+01:00"
-    },
-    {
-      "id": "26837256-0-1",
-      "lat": 42.05902,
-      "lon": -5.67803,
-      "event": "Incidencia de tráfico",
-      "description": "",
-      "road": "A-52",
-      "direction": "",
-      "municipality": "Santibáñez de Tera",
-      "province": "Zamora",
-      "severity": "low",
-      "startTime": "2026-12-25T22:55:25.000+01:00"
-    },
-    {
-      "id": "26837531-0-0",
+      "id": "26838664-0-0",
       "lat": 42.55291,
       "lon": -5.58511,
       "event": "vehicle Stuck",
@@ -10896,337 +10805,103 @@
       "municipality": "León",
       "province": "León",
       "severity": "",
-      "startTime": "2026-12-25T23:26:35.000+01:00"
+      "startTime": "2026-12-26T04:25:10.000+01:00"
     },
     {
-      "id": "26837534-0-0",
-      "lat": 39.91025,
-      "lon": -3.4757037,
-      "event": "snowploughs In Use",
-      "description": "",
-      "road": "A-4",
-      "direction": "",
-      "municipality": "Ocaña",
-      "province": "Toledo",
-      "severity": "",
-      "startTime": "2026-12-25T23:26:54.000+01:00"
-    },
-    {
-      "id": "26837534-0-1",
-      "lat": 40.37448,
-      "lon": -3.6821277,
-      "event": "snowploughs In Use",
-      "description": "",
-      "road": "A-4",
-      "direction": "",
-      "municipality": "Ocaña",
-      "province": "Toledo",
-      "severity": "",
-      "startTime": "2026-12-25T23:26:54.000+01:00"
-    },
-    {
-      "id": "26837566-0-0",
-      "lat": 42.552387,
-      "lon": -5.476637,
+      "id": "26838672-0-0",
+      "lat": 41.632866,
+      "lon": 0.757346,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "LE-5603",
+      "road": "A-2",
       "direction": "",
-      "municipality": "Villaturiel",
-      "province": "León",
+      "municipality": "Bell-lloc d'Urgell",
+      "province": "Lleida",
       "severity": "",
-      "startTime": "2026-12-25T23:30:43.000+01:00"
+      "startTime": "2026-12-26T04:32:44.000+01:00"
     },
     {
-      "id": "26837569-0-0",
-      "lat": 42.61884,
-      "lon": -5.60333,
-      "event": "vehicle Stuck",
+      "id": "26838673-0-0",
+      "lat": 42.442993,
+      "lon": -4.3952193,
+      "event": "Incidencia de tráfico",
       "description": "",
-      "road": "CL-623",
+      "road": "A-67",
       "direction": "",
-      "municipality": "San Andrés del Rabanedo",
-      "province": "León",
-      "severity": "",
-      "startTime": "2026-12-25T23:31:25.000+01:00"
+      "municipality": "Espinosa de Villagonzalo",
+      "province": "Palencia",
+      "severity": "low",
+      "startTime": "2026-12-26T04:33:06.000+01:00"
     },
     {
-      "id": "26837572-0-0",
-      "lat": 28.044044,
-      "lon": -15.480585,
-      "event": "vehicle Stuck",
+      "id": "26838673-0-1",
+      "lat": 42.36387,
+      "lon": -4.39028,
+      "event": "Incidencia de tráfico",
       "description": "",
-      "road": "GC-15",
+      "road": "A-67",
       "direction": "",
-      "municipality": "Santa Brígida",
-      "province": "Las Palmas",
-      "severity": "",
-      "startTime": "2026-12-25T23:31:36.000+01:00"
+      "municipality": "Espinosa de Villagonzalo",
+      "province": "Palencia",
+      "severity": "low",
+      "startTime": "2026-12-26T04:33:06.000+01:00"
     },
     {
-      "id": "26837573-0-0",
-      "lat": 42.553173,
-      "lon": -5.475019,
+      "id": "26838680-0-0",
+      "lat": 40.333,
+      "lon": -3.847584,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "LE-5603",
+      "road": "M-50",
       "direction": "",
-      "municipality": "Villaturiel",
-      "province": "León",
-      "severity": "",
-      "startTime": "2026-12-25T23:31:36.000+01:00"
-    },
-    {
-      "id": "26837577-0-0",
-      "lat": 43.56951,
-      "lon": -7.25854,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "LU-P-2006",
-      "direction": "",
-      "municipality": "Foz",
-      "province": "Lugo",
-      "severity": "",
-      "startTime": "2026-12-25T23:32:20.000+01:00"
-    },
-    {
-      "id": "26837596-0-0",
-      "lat": 39.98178,
-      "lon": -4.28868,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "TO-1029",
-      "direction": "",
-      "municipality": "Torrijos",
-      "province": "Toledo",
-      "severity": "",
-      "startTime": "2026-12-25T23:34:53.000+01:00"
-    },
-    {
-      "id": "26837617-0-0",
-      "lat": 40.204117,
-      "lon": -4.939316,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "CL-501",
-      "direction": "",
-      "municipality": "Lanzahíta",
-      "province": "Ávila",
-      "severity": "",
-      "startTime": "2026-12-25T23:37:52.000+01:00"
-    },
-    {
-      "id": "26837621-0-0",
-      "lat": 42.930202,
-      "lon": -8.282073,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-54",
-      "direction": "",
-      "municipality": "O Pino",
-      "province": "A Coruña",
-      "severity": "",
-      "startTime": "2026-12-25T23:38:36.000+01:00"
-    },
-    {
-      "id": "26837628-0-0",
-      "lat": 42.51952,
-      "lon": -0.37132,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "N-330a",
-      "direction": "",
-      "municipality": "Sabiñánigo",
-      "province": "Huesca",
-      "severity": "",
-      "startTime": "2026-12-25T23:40:07.000+01:00"
-    },
-    {
-      "id": "26837635-0-0",
-      "lat": 39.371277,
-      "lon": -0.52019,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "CV-415",
-      "direction": "",
-      "municipality": "Picassent",
-      "province": "València/Valencia",
-      "severity": "",
-      "startTime": "2026-12-25T23:41:53.000+01:00"
-    },
-    {
-      "id": "26837643-0-0",
-      "lat": 39.48578,
-      "lon": 2.826653,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "VS-Ma-19-C",
-      "direction": "",
-      "municipality": "Llucmajor",
-      "province": "Illes Balears",
-      "severity": "",
-      "startTime": "2026-12-25T23:42:56.000+01:00"
-    },
-    {
-      "id": "26837665-0-0",
-      "lat": 40.18803,
-      "lon": -4.04109,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "CM-4004a",
-      "direction": "",
-      "municipality": "Casarrubios del Monte",
-      "province": "Toledo",
-      "severity": "",
-      "startTime": "2026-12-25T23:46:37.000+01:00"
-    },
-    {
-      "id": "26837669-0-0",
-      "lat": 28.40116,
-      "lon": -16.57132,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "TF-315",
-      "direction": "",
-      "municipality": "Los Realejos",
-      "province": "Santa Cruz de Tenerife",
-      "severity": "",
-      "startTime": "2026-12-25T23:46:54.000+01:00"
-    },
-    {
-      "id": "26837672-0-0",
-      "lat": 42.445427,
-      "lon": -8.637632,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "PO-223",
-      "direction": "",
-      "municipality": "Pontevedra",
-      "province": "Pontevedra",
-      "severity": "",
-      "startTime": "2026-12-25T23:47:07.000+01:00"
-    },
-    {
-      "id": "26837673-0-0",
-      "lat": 36.88363,
-      "lon": -2.398037,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-7",
-      "direction": "",
-      "municipality": "Viator",
-      "province": "Almería",
-      "severity": "",
-      "startTime": "2026-12-25T23:47:18.000+01:00"
-    },
-    {
-      "id": "26837690-0-0",
-      "lat": 42.51952,
-      "lon": -0.37132,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "N-330a",
-      "direction": "",
-      "municipality": "Sabiñánigo",
-      "province": "Huesca",
-      "severity": "",
-      "startTime": "2026-12-25T23:49:24.000+01:00"
-    },
-    {
-      "id": "26837711-0-0",
-      "lat": 37.90784,
-      "lon": -6.809034,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "N-433",
-      "direction": "",
-      "municipality": "Cortegana",
-      "province": "Huelva",
-      "severity": "",
-      "startTime": "2026-12-25T23:52:49.000+01:00"
-    },
-    {
-      "id": "26837719-0-0",
-      "lat": 40.4152,
-      "lon": -3.8882,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "VS-M-50-D",
-      "direction": "",
-      "municipality": "Boadilla del Monte",
+      "municipality": "Alcorcón",
       "province": "Madrid",
       "severity": "",
-      "startTime": "2026-12-25T23:53:52.000+01:00"
+      "startTime": "2026-12-26T04:38:46.000+01:00"
     },
     {
-      "id": "26837721-0-0",
-      "lat": 28.40089,
-      "lon": -16.57068,
+      "id": "26838683-0-0",
+      "lat": 38.3856,
+      "lon": -0.48756,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "TF-315",
+      "road": "CV-821",
       "direction": "",
-      "municipality": "Los Realejos",
-      "province": "Santa Cruz de Tenerife",
+      "municipality": "Alacant/Alicante",
+      "province": "Alacant/Alicante",
       "severity": "",
-      "startTime": "2026-12-25T23:54:14.000+01:00"
+      "startTime": "2026-12-26T04:44:40.000+01:00"
     },
     {
-      "id": "26837754-0-0",
-      "lat": 36.45372,
-      "lon": -5.07292,
+      "id": "26838692-0-0",
+      "lat": 38.28917,
+      "lon": -0.709192,
       "event": "vehicle Stuck",
       "description": "",
       "road": "A-7",
       "direction": "",
-      "municipality": "Estepona",
-      "province": "Málaga",
+      "municipality": "Elx/Elche",
+      "province": "Alacant/Alicante",
       "severity": "",
-      "startTime": "2026-12-25T23:58:09.000+01:00"
+      "startTime": "2026-12-26T04:51:37.000+01:00"
     },
     {
-      "id": "26837775-0-0",
-      "lat": 40.00017,
-      "lon": -0.04466,
+      "id": "26838694-0-0",
+      "lat": 38.950123,
+      "lon": -0.200942,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "N-340a",
+      "road": "AP-7",
       "direction": "",
-      "municipality": "Castelló de la Plana",
-      "province": "Castelló/Castellón",
+      "municipality": "el Real de Gandia",
+      "province": "València/Valencia",
       "severity": "",
-      "startTime": "2026-12-26T00:00:58.000+01:00"
+      "startTime": "2026-12-26T04:52:34.000+01:00"
     },
     {
-      "id": "26837779-0-0",
-      "lat": 28.108541,
-      "lon": -15.583456,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "GC-75",
-      "direction": "",
-      "municipality": "Moya",
-      "province": "Las Palmas",
-      "severity": "",
-      "startTime": "2026-12-26T00:01:21.000+01:00"
-    },
-    {
-      "id": "26837780-0-0",
-      "lat": 39.241325,
-      "lon": -2.243866,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "N-301",
-      "direction": "",
-      "municipality": "La Roda",
-      "province": "Albacete",
-      "severity": "",
-      "startTime": "2026-12-26T00:01:30.000+01:00"
-    },
-    {
-      "id": "26837791-0-0",
-      "lat": 37.68213,
-      "lon": -1.68286,
+      "id": "26838698-0-0",
+      "lat": 37.68198,
+      "lon": -1.68294,
       "event": "vehicle Stuck",
       "description": "",
       "road": "N-340a",
@@ -11234,38 +10909,38 @@
       "municipality": "Lorca",
       "province": "Murcia",
       "severity": "",
-      "startTime": "2026-12-26T00:02:35.000+01:00"
+      "startTime": "2026-12-26T04:55:50.000+01:00"
     },
     {
-      "id": "26837816-0-0",
-      "lat": 40.26389,
-      "lon": -3.74046,
+      "id": "26838704-0-0",
+      "lat": 40.00066,
+      "lon": -0.04498,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "M-506",
+      "road": "N-340a",
       "direction": "",
-      "municipality": "Fuenlabrada",
-      "province": "Madrid",
+      "municipality": "Castelló de la Plana",
+      "province": "Castelló/Castellón",
       "severity": "",
-      "startTime": "2026-12-26T00:06:12.000+01:00"
+      "startTime": "2026-12-26T04:58:45.000+01:00"
     },
     {
-      "id": "26837821-0-0",
-      "lat": 37.40847,
-      "lon": -2.1548,
+      "id": "26838707-0-0",
+      "lat": 39.99586,
+      "lon": -0.0886,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "AL-7100",
+      "road": "N-340",
       "direction": "",
-      "municipality": "Albox",
-      "province": "Almería",
+      "municipality": "Castelló de la Plana",
+      "province": "Castelló/Castellón",
       "severity": "",
-      "startTime": "2026-12-26T00:06:43.000+01:00"
+      "startTime": "2026-12-26T05:00:12.000+01:00"
     },
     {
-      "id": "26837822-0-0",
-      "lat": 43.29841,
-      "lon": -8.03493,
+      "id": "26838722-0-0",
+      "lat": 43.29846,
+      "lon": -8.03485,
       "event": "vehicle Stuck",
       "description": "",
       "road": "DP-0905",
@@ -11273,155 +10948,77 @@
       "municipality": "Monfero",
       "province": "A Coruña",
       "severity": "",
-      "startTime": "2026-12-26T00:06:55.000+01:00"
+      "startTime": "2026-12-26T05:06:40.000+01:00"
     },
     {
-      "id": "26837825-0-0",
-      "lat": 42.42709,
-      "lon": -8.665477,
+      "id": "26838725-0-0",
+      "lat": 39.336792,
+      "lon": -4.658322,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "EP-0602",
+      "road": "CM-4106",
       "direction": "",
-      "municipality": "Poio",
-      "province": "Pontevedra",
-      "severity": "",
-      "startTime": "2026-12-26T00:07:33.000+01:00"
-    },
-    {
-      "id": "26837832-0-0",
-      "lat": 39.099743,
-      "lon": -5.79712,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "EX-354",
-      "direction": "",
-      "municipality": "Villar de Rena",
-      "province": "Badajoz",
-      "severity": "",
-      "startTime": "2026-12-26T00:08:54.000+01:00"
-    },
-    {
-      "id": "26837843-0-0",
-      "lat": 42.3612,
-      "lon": -3.6397617,
-      "event": "snowploughs In Use",
-      "description": "",
-      "road": "A-1",
-      "direction": "",
-      "municipality": "Burgos",
-      "province": "Burgos",
-      "severity": "",
-      "startTime": "2026-12-26T00:10:24.000+01:00"
-    },
-    {
-      "id": "26837843-0-1",
-      "lat": 41.211143,
-      "lon": -3.580015,
-      "event": "snowploughs In Use",
-      "description": "",
-      "road": "A-1",
-      "direction": "",
-      "municipality": "Burgos",
-      "province": "Burgos",
-      "severity": "",
-      "startTime": "2026-12-26T00:10:24.000+01:00"
-    },
-    {
-      "id": "26837848-0-0",
-      "lat": 36.63926,
-      "lon": -4.49854,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-7050",
-      "direction": "",
-      "municipality": "Torremolinos",
-      "province": "Málaga",
-      "severity": "",
-      "startTime": "2026-12-26T00:11:07.000+01:00"
-    },
-    {
-      "id": "26837858-0-0",
-      "lat": 37.1396,
-      "lon": -3.65098,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-338",
-      "direction": "",
-      "municipality": "Las Gabias",
-      "province": "Granada",
-      "severity": "",
-      "startTime": "2026-12-26T00:13:09.000+01:00"
-    },
-    {
-      "id": "26837867-0-0",
-      "lat": 37.13954,
-      "lon": -3.65105,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-338",
-      "direction": "",
-      "municipality": "Las Gabias",
-      "province": "Granada",
-      "severity": "",
-      "startTime": "2026-12-26T00:14:12.000+01:00"
-    },
-    {
-      "id": "26837872-0-0",
-      "lat": 36.75431,
-      "lon": -3.173727,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-7",
-      "direction": "",
-      "municipality": "Albuñol",
-      "province": "Granada",
-      "severity": "",
-      "startTime": "2026-12-26T00:14:41.000+01:00"
-    },
-    {
-      "id": "26837885-0-0",
-      "lat": 38.694805,
-      "lon": -2.69309,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "CM-3202",
-      "direction": "",
-      "municipality": "Villanueva de la Fuente",
+      "municipality": "Horcajo de los Montes",
       "province": "Ciudad Real",
       "severity": "",
-      "startTime": "2026-12-26T00:16:28.000+01:00"
+      "startTime": "2026-12-26T05:07:06.000+01:00"
     },
     {
-      "id": "26837906-0-0",
-      "lat": 43.366825,
-      "lon": -4.520085,
+      "id": "26838728-0-0",
+      "lat": 40.00028,
+      "lon": -0.04469,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "N-621",
+      "road": "N-340a",
       "direction": "",
-      "municipality": "Val de San Vicente",
-      "province": "Cantabria",
+      "municipality": "Castelló de la Plana",
+      "province": "Castelló/Castellón",
       "severity": "",
-      "startTime": "2026-12-26T00:19:26.000+01:00"
+      "startTime": "2026-12-26T05:08:12.000+01:00"
     },
     {
-      "id": "26837910-0-0",
-      "lat": 43.179688,
-      "lon": -7.754588,
+      "id": "26838730-0-0",
+      "lat": 43.37372,
+      "lon": -5.810836,
       "event": "vehicle Stuck",
       "description": "",
       "road": "N-634",
       "direction": "",
-      "municipality": "Begonte",
-      "province": "Lugo",
+      "municipality": "Oviedo",
+      "province": "Asturias",
       "severity": "",
-      "startTime": "2026-12-26T00:19:58.000+01:00"
+      "startTime": "2026-12-26T05:09:16.000+01:00"
     },
     {
-      "id": "26837912-0-0",
-      "lat": 43.68229,
-      "lon": -7.61564,
+      "id": "26838731-0-0",
+      "lat": 40.33042,
+      "lon": -3.72406,
+      "event": "vehicle Stuck",
+      "description": "",
+      "road": "M-45",
+      "direction": "",
+      "municipality": "Getafe",
+      "province": "Madrid",
+      "severity": "",
+      "startTime": "2026-12-26T05:09:58.000+01:00"
+    },
+    {
+      "id": "26838734-0-0",
+      "lat": 39.246708,
+      "lon": -0.353404,
+      "event": "vehicle Stuck",
+      "description": "",
+      "road": "A-38",
+      "direction": "",
+      "municipality": "Sueca",
+      "province": "València/Valencia",
+      "severity": "",
+      "startTime": "2026-12-26T05:13:05.000+01:00"
+    },
+    {
+      "id": "26838744-0-0",
+      "lat": 43.68225,
+      "lon": -7.61571,
       "event": "vehicle Stuck",
       "description": "",
       "road": "LU-862",
@@ -11429,285 +11026,77 @@
       "municipality": "Viveiro",
       "province": "Lugo",
       "severity": "",
-      "startTime": "2026-12-26T00:20:15.000+01:00"
+      "startTime": "2026-12-26T05:20:18.000+01:00"
     },
     {
-      "id": "26837916-0-0",
-      "lat": 41.401485,
-      "lon": 1.778229,
+      "id": "26838764-0-0",
+      "lat": 37.38275,
+      "lon": -6.04774,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "AP-7",
+      "road": "A-49",
       "direction": "",
-      "municipality": "Subirats",
-      "province": "Barcelona",
-      "severity": "",
-      "startTime": "2026-12-26T00:21:27.000+01:00"
-    },
-    {
-      "id": "26837917-0-0",
-      "lat": 37.209538,
-      "lon": -7.20926,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-5055",
-      "direction": "",
-      "municipality": "Lepe",
-      "province": "Huelva",
-      "severity": "",
-      "startTime": "2026-12-26T00:21:30.000+01:00"
-    },
-    {
-      "id": "26837918-0-0",
-      "lat": 37.13976,
-      "lon": -3.65033,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-338",
-      "direction": "",
-      "municipality": "Las Gabias",
-      "province": "Granada",
-      "severity": "",
-      "startTime": "2026-12-26T00:21:32.000+01:00"
-    },
-    {
-      "id": "26837922-0-0",
-      "lat": 40.26394,
-      "lon": -3.74052,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "M-506",
-      "direction": "",
-      "municipality": "Fuenlabrada",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-26T00:22:08.000+01:00"
-    },
-    {
-      "id": "26837923-0-0",
-      "lat": 37.1259,
-      "lon": -3.6041,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "GR-3209",
-      "direction": "",
-      "municipality": "Ogíjares",
-      "province": "Granada",
-      "severity": "",
-      "startTime": "2026-12-26T00:22:09.000+01:00"
-    },
-    {
-      "id": "26837925-0-0",
-      "lat": 43.344063,
-      "lon": -8.408139,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "AC-11",
-      "direction": "",
-      "municipality": "A Coruña",
-      "province": "A Coruña",
-      "severity": "",
-      "startTime": "2026-12-26T00:22:21.000+01:00"
-    },
-    {
-      "id": "26837954-0-0",
-      "lat": 41.399315,
-      "lon": 1.776731,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "AP-7",
-      "direction": "",
-      "municipality": "Subirats",
-      "province": "Barcelona",
-      "severity": "",
-      "startTime": "2026-12-26T00:28:12.000+01:00"
-    },
-    {
-      "id": "26837955-0-0",
-      "lat": 39.998203,
-      "lon": -4.669541,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "TO-1261",
-      "direction": "",
-      "municipality": "Cazalegas",
-      "province": "Toledo",
-      "severity": "",
-      "startTime": "2026-12-26T00:28:12.000+01:00"
-    },
-    {
-      "id": "26837958-0-0",
-      "lat": 37.467625,
-      "lon": -5.716554,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-4",
-      "direction": "",
-      "municipality": "Carmona",
+      "municipality": "Castilleja de la Cuesta",
       "province": "Sevilla",
       "severity": "",
-      "startTime": "2026-12-26T00:28:55.000+01:00"
+      "startTime": "2026-12-26T05:29:13.000+01:00"
     },
     {
-      "id": "26837966-0-0",
-      "lat": 43.12721,
-      "lon": -4.073741,
+      "id": "26838767-0-0",
+      "lat": 37.9717,
+      "lon": -1.2103432,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "A-67",
+      "road": "T-610",
       "direction": "",
-      "municipality": "Bárcena de Pie de Concha",
-      "province": "Cantabria",
-      "severity": "",
-      "startTime": "2026-12-26T00:30:46.000+01:00"
-    },
-    {
-      "id": "26837971-0-0",
-      "lat": 42.08511,
-      "lon": 2.226205,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "C-17",
-      "direction": "",
-      "municipality": "Orís",
-      "province": "Barcelona",
-      "severity": "",
-      "startTime": "2026-12-26T00:31:53.000+01:00"
-    },
-    {
-      "id": "26837972-0-0",
-      "lat": 37.468872,
-      "lon": -5.712604,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-4",
-      "direction": "",
-      "municipality": "Carmona",
-      "province": "Sevilla",
-      "severity": "",
-      "startTime": "2026-12-26T00:31:58.000+01:00"
-    },
-    {
-      "id": "26837977-0-0",
-      "lat": 36.73311,
-      "lon": -4.37654,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-7",
-      "direction": "",
-      "municipality": "Málaga",
-      "province": "Málaga",
-      "severity": "",
-      "startTime": "2026-12-26T00:33:17.000+01:00"
-    },
-    {
-      "id": "26837989-0-0",
-      "lat": 40.46107,
-      "lon": -3.62222,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "M-40",
-      "direction": "",
-      "municipality": "Madrid",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-26T00:34:29.000+01:00"
-    },
-    {
-      "id": "26837990-0-0",
-      "lat": 37.58537,
-      "lon": -4.632797,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-309a",
-      "direction": "",
-      "municipality": "Montilla",
-      "province": "Córdoba",
-      "severity": "",
-      "startTime": "2026-12-26T00:34:36.000+01:00"
-    },
-    {
-      "id": "26837991-0-0",
-      "lat": 39.64905,
-      "lon": -4.99388,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "N-502",
-      "direction": "",
-      "municipality": "La Nava de Ricomalillo",
-      "province": "Toledo",
-      "severity": "",
-      "startTime": "2026-12-26T00:35:07.000+01:00"
-    },
-    {
-      "id": "26837993-0-0",
-      "lat": 43.25368,
-      "lon": -5.78577,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "MI-2",
-      "direction": "",
-      "municipality": "Mieres",
-      "province": "Asturias",
-      "severity": "",
-      "startTime": "2026-12-26T00:35:46.000+01:00"
-    },
-    {
-      "id": "26837994-0-0",
-      "lat": 40.3536,
-      "lon": -3.79852,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "M-406",
-      "direction": "",
-      "municipality": "Alcorcón",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-26T00:35:48.000+01:00"
-    },
-    {
-      "id": "26837998-0-0",
-      "lat": 37.507652,
-      "lon": -5.803981,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-462",
-      "direction": "",
-      "municipality": "Carmona",
-      "province": "Sevilla",
-      "severity": "",
-      "startTime": "2026-12-26T00:37:03.000+01:00"
-    },
-    {
-      "id": "26838002-0-0",
-      "lat": 28.12652,
-      "lon": -16.467407,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "TF-1",
-      "direction": "",
-      "municipality": "Arico",
-      "province": "Santa Cruz de Tenerife",
-      "severity": "",
-      "startTime": "2026-12-26T00:38:04.000+01:00"
-    },
-    {
-      "id": "26838014-0-0",
-      "lat": 37.74812,
-      "lon": -1.51681,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "N-340a",
-      "direction": "",
-      "municipality": "Totana",
+      "municipality": "Alcantarilla",
       "province": "Murcia",
       "severity": "",
-      "startTime": "2026-12-26T00:39:44.000+01:00"
+      "startTime": "2026-12-26T05:30:07.000+01:00"
     },
     {
-      "id": "26838015-0-0",
-      "lat": 40.39865,
-      "lon": -3.64807,
+      "id": "26838780-0-0",
+      "lat": 40.31476,
+      "lon": -3.69234,
+      "event": "vehicle Stuck",
+      "description": "",
+      "road": "A-4",
+      "direction": "",
+      "municipality": "Getafe",
+      "province": "Madrid",
+      "severity": "",
+      "startTime": "2026-12-26T05:34:14.000+01:00"
+    },
+    {
+      "id": "26838781-0-0",
+      "lat": 41.939213,
+      "lon": -5.548151,
+      "event": "vehicle Stuck",
+      "description": "",
+      "road": "A-6",
+      "direction": "",
+      "municipality": "San Esteban del Molar",
+      "province": "Zamora",
+      "severity": "",
+      "startTime": "2026-12-26T05:34:29.000+01:00"
+    },
+    {
+      "id": "26838784-0-0",
+      "lat": 40.108494,
+      "lon": -3.8403456,
+      "event": "vehicle Stuck",
+      "description": "",
+      "road": "A-42",
+      "direction": "",
+      "municipality": "Illescas",
+      "province": "Toledo",
+      "severity": "",
+      "startTime": "2026-12-26T05:35:35.000+01:00"
+    },
+    {
+      "id": "26838795-0-0",
+      "lat": 40.39857,
+      "lon": -3.64803,
       "event": "vehicle Stuck",
       "description": "",
       "road": "VS-A-3-C",
@@ -11715,49 +11104,49 @@
       "municipality": "Madrid",
       "province": "Madrid",
       "severity": "",
-      "startTime": "2026-12-26T00:39:47.000+01:00"
+      "startTime": "2026-12-26T05:38:43.000+01:00"
     },
     {
-      "id": "26838020-0-0",
-      "lat": 40.22308,
-      "lon": -3.61486,
+      "id": "26838803-0-0",
+      "lat": 41.937355,
+      "lon": 0.465102,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "M-506",
+      "road": "N-230",
       "direction": "",
-      "municipality": "San Martín de la Vega",
-      "province": "Madrid",
+      "municipality": "Baélls",
+      "province": "Huesca",
       "severity": "",
-      "startTime": "2026-12-26T00:41:04.000+01:00"
+      "startTime": "2026-12-26T05:40:37.000+01:00"
     },
     {
-      "id": "26838029-0-0",
-      "lat": 37.9652,
-      "lon": -0.73199,
+      "id": "26838808-0-0",
+      "lat": 39.67411,
+      "lon": 2.83424,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "CV-95",
+      "road": "Ma-13",
       "direction": "",
-      "municipality": "Torrevieja",
-      "province": "Alacant/Alicante",
+      "municipality": "Binissalem",
+      "province": "Illes Balears",
       "severity": "",
-      "startTime": "2026-12-26T00:41:58.000+01:00"
+      "startTime": "2026-12-26T05:42:40.000+01:00"
     },
     {
-      "id": "26838030-0-0",
-      "lat": 40.41041,
-      "lon": -3.36825,
+      "id": "26838814-0-0",
+      "lat": 41.62392,
+      "lon": 2.273623,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "M-224",
+      "road": "C-352",
       "direction": "",
-      "municipality": "Torres de la Alameda",
-      "province": "Madrid",
+      "municipality": "Canovelles",
+      "province": "Barcelona",
       "severity": "",
-      "startTime": "2026-12-26T00:42:07.000+01:00"
+      "startTime": "2026-12-26T05:47:23.000+01:00"
     },
     {
-      "id": "26838038-0-0",
+      "id": "26838817-0-0",
       "lat": 40.48765,
       "lon": -3.96759,
       "event": "vehicle Stuck",
@@ -11767,319 +11156,124 @@
       "municipality": "Villanueva del Pardillo",
       "province": "Madrid",
       "severity": "",
-      "startTime": "2026-12-26T00:42:36.000+01:00"
+      "startTime": "2026-12-26T05:49:20.000+01:00"
     },
     {
-      "id": "26838039-0-0",
-      "lat": 38.900303,
-      "lon": -6.370071,
+      "id": "26838818-0-0",
+      "lat": 39.7197,
+      "lon": 2.92777,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "A-66",
+      "road": "Ma-13",
       "direction": "",
-      "municipality": "Mérida",
-      "province": "Badajoz",
+      "municipality": "Inca",
+      "province": "Illes Balears",
       "severity": "",
-      "startTime": "2026-12-26T00:42:52.000+01:00"
+      "startTime": "2026-12-26T05:49:36.000+01:00"
     },
     {
-      "id": "26838040-0-0",
-      "lat": 40.44522,
-      "lon": -3.52525,
+      "id": "26838819-0-0",
+      "lat": 40.13357,
+      "lon": -3.65715,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "M-21",
+      "road": "A-4",
       "direction": "",
-      "municipality": "San Fernando de Henares",
+      "municipality": "Ciempozuelos",
       "province": "Madrid",
       "severity": "",
-      "startTime": "2026-12-26T00:43:10.000+01:00"
+      "startTime": "2026-12-26T05:49:41.000+01:00"
     },
     {
-      "id": "26838041-0-0",
-      "lat": 40.44782,
-      "lon": -3.60334,
+      "id": "26838823-0-0",
+      "lat": 39.99022,
+      "lon": -4.030493,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "M-40",
+      "road": "CM-4003",
+      "direction": "",
+      "municipality": "Bargas",
+      "province": "Toledo",
+      "severity": "",
+      "startTime": "2026-12-26T05:51:08.000+01:00"
+    },
+    {
+      "id": "26838828-0-0",
+      "lat": 39.36357,
+      "lon": -0.44552,
+      "event": "vehicle Stuck",
+      "description": "",
+      "road": "V-31R",
+      "direction": "",
+      "municipality": "Picassent",
+      "province": "València/Valencia",
+      "severity": "",
+      "startTime": "2026-12-26T05:52:24.000+01:00"
+    },
+    {
+      "id": "26838829-0-0",
+      "lat": 38.695213,
+      "lon": -2.6933033,
+      "event": "vehicle Stuck",
+      "description": "",
+      "road": "CM-3202",
+      "direction": "",
+      "municipality": "Villanueva de la Fuente",
+      "province": "Ciudad Real",
+      "severity": "",
+      "startTime": "2026-12-26T05:52:33.000+01:00"
+    },
+    {
+      "id": "26838832-0-0",
+      "lat": 39.37798,
+      "lon": -0.40384,
+      "event": "vehicle Stuck",
+      "description": "",
+      "road": "V-31",
+      "direction": "",
+      "municipality": "Silla",
+      "province": "València/Valencia",
+      "severity": "",
+      "startTime": "2026-12-26T05:53:45.000+01:00"
+    },
+    {
+      "id": "26838836-0-0",
+      "lat": 39.77651,
+      "lon": 2.99027,
+      "event": "vehicle Stuck",
+      "description": "",
+      "road": "Ma-13",
+      "direction": "",
+      "municipality": "Campanet",
+      "province": "Illes Balears",
+      "severity": "",
+      "startTime": "2026-12-26T05:55:53.000+01:00"
+    },
+    {
+      "id": "26838837-0-0",
+      "lat": 40.4686,
+      "lon": -3.57582,
+      "event": "vehicle Stuck",
+      "description": "",
+      "road": "M-14",
       "direction": "",
       "municipality": "Madrid",
       "province": "Madrid",
       "severity": "",
-      "startTime": "2026-12-26T00:43:57.000+01:00"
+      "startTime": "2026-12-26T05:57:07.000+01:00"
     },
     {
-      "id": "26838052-0-0",
-      "lat": 40.044792,
-      "lon": -5.744312,
+      "id": "26838840-0-0",
+      "lat": 36.48932,
+      "lon": -6.143645,
       "event": "vehicle Stuck",
       "description": "",
-      "road": "EX-392",
+      "road": "A-4",
       "direction": "",
-      "municipality": "Jaraíz de la Vera",
-      "province": "Cáceres",
+      "municipality": "Puerto Real",
+      "province": "Cádiz",
       "severity": "",
-      "startTime": "2026-12-26T00:46:12.000+01:00"
-    },
-    {
-      "id": "26838055-0-0",
-      "lat": 37.38164,
-      "lon": -6.0432,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-49",
-      "direction": "",
-      "municipality": "Camas",
-      "province": "Sevilla",
-      "severity": "",
-      "startTime": "2026-12-26T00:46:36.000+01:00"
-    },
-    {
-      "id": "26838059-0-0",
-      "lat": 42.504856,
-      "lon": -7.834449,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "N-540",
-      "direction": "",
-      "municipality": "Carballedo",
-      "province": "Lugo",
-      "severity": "",
-      "startTime": "2026-12-26T00:46:56.000+01:00"
-    },
-    {
-      "id": "26838064-0-0",
-      "lat": 36.75997,
-      "lon": -3.84375,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "N-340",
-      "direction": "",
-      "municipality": "Nerja",
-      "province": "Málaga",
-      "severity": "",
-      "startTime": "2026-12-26T00:49:19.000+01:00"
-    },
-    {
-      "id": "26838067-0-0",
-      "lat": 40.64202,
-      "lon": -4.00542,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "M-601",
-      "direction": "",
-      "municipality": "Collado Villalba",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-26T00:51:31.000+01:00"
-    },
-    {
-      "id": "26838068-0-0",
-      "lat": 37.35293,
-      "lon": -6.57187,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-49",
-      "direction": "",
-      "municipality": "Bollullos Par del Condado",
-      "province": "Huelva",
-      "severity": "",
-      "startTime": "2026-12-26T00:51:32.000+01:00"
-    },
-    {
-      "id": "26838069-0-0",
-      "lat": 37.90868,
-      "lon": -1.1610084,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-30",
-      "direction": "",
-      "municipality": "Murcia",
-      "province": "Murcia",
-      "severity": "",
-      "startTime": "2026-12-26T00:51:59.000+01:00"
-    },
-    {
-      "id": "26838070-0-0",
-      "lat": 42.11502,
-      "lon": -0.98601,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-125",
-      "direction": "",
-      "municipality": "Erla",
-      "province": "Zaragoza",
-      "severity": "",
-      "startTime": "2026-12-26T00:52:11.000+01:00"
-    },
-    {
-      "id": "26838075-0-0",
-      "lat": 40.63437,
-      "lon": -4.0092,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "N-6",
-      "direction": "",
-      "municipality": "Collado Villalba",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-26T00:53:33.000+01:00"
-    },
-    {
-      "id": "26838078-0-0",
-      "lat": 37.382008,
-      "lon": -6.0452447,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-49",
-      "direction": "",
-      "municipality": "Camas",
-      "province": "Sevilla",
-      "severity": "",
-      "startTime": "2026-12-26T00:54:11.000+01:00"
-    },
-    {
-      "id": "26838080-0-0",
-      "lat": 41.382454,
-      "lon": -4.961517,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-6",
-      "direction": "",
-      "municipality": "Rueda",
-      "province": "Valladolid",
-      "severity": "",
-      "startTime": "2026-12-26T00:54:49.000+01:00"
-    },
-    {
-      "id": "26838081-0-0",
-      "lat": 38.606327,
-      "lon": -0.0861663,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "CV-760",
-      "direction": "",
-      "municipality": "la Nucia",
-      "province": "Alacant/Alicante",
-      "severity": "",
-      "startTime": "2026-12-26T00:54:53.000+01:00"
-    },
-    {
-      "id": "26838082-0-0",
-      "lat": 37.346,
-      "lon": -6.62422,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-49",
-      "direction": "",
-      "municipality": "Niebla",
-      "province": "Huelva",
-      "severity": "",
-      "startTime": "2026-12-26T00:55:15.000+01:00"
-    },
-    {
-      "id": "26838083-0-0",
-      "lat": 42.996075,
-      "lon": -4.1404967,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "N-611",
-      "direction": "",
-      "municipality": "Reinosa",
-      "province": "Cantabria",
-      "severity": "",
-      "startTime": "2026-12-26T00:55:21.000+01:00"
-    },
-    {
-      "id": "26838084-0-0",
-      "lat": 42.61768,
-      "lon": -5.60262,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "CL-623",
-      "direction": "",
-      "municipality": "San Andrés del Rabanedo",
-      "province": "León",
-      "severity": "",
-      "startTime": "2026-12-26T00:55:35.000+01:00"
-    },
-    {
-      "id": "26838085-0-0",
-      "lat": 27.761835,
-      "lon": -15.593284,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "GC-500",
-      "direction": "",
-      "municipality": "San Bartolomé de Tirajana",
-      "province": "Las Palmas",
-      "severity": "",
-      "startTime": "2026-12-26T00:55:58.000+01:00"
-    },
-    {
-      "id": "26838086-0-0",
-      "lat": 40.27001,
-      "lon": -3.75507,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "VS-A-42-C",
-      "direction": "",
-      "municipality": "Fuenlabrada",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-26T00:56:11.000+01:00"
-    },
-    {
-      "id": "26838087-0-0",
-      "lat": 43.56959,
-      "lon": -7.25811,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "LU-P-2006",
-      "direction": "",
-      "municipality": "Foz",
-      "province": "Lugo",
-      "severity": "",
-      "startTime": "2026-12-26T00:56:13.000+01:00"
-    },
-    {
-      "id": "26838091-0-0",
-      "lat": 38.73436,
-      "lon": -3.981988,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "CM-413",
-      "direction": "",
-      "municipality": "Argamasilla de Calatrava",
-      "province": "Ciudad Real",
-      "severity": "",
-      "startTime": "2026-12-26T00:56:21.000+01:00"
-    },
-    {
-      "id": "26838092-0-0",
-      "lat": 37.287903,
-      "lon": -7.1414094,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "N-431",
-      "direction": "",
-      "municipality": "Cartaya",
-      "province": "Huelva",
-      "severity": "",
-      "startTime": "2026-12-26T00:57:00.000+01:00"
-    },
-    {
-      "id": "26838094-0-0",
-      "lat": 40.46911,
-      "lon": -3.43174,
-      "event": "vehicle Stuck",
-      "description": "",
-      "road": "A-2",
-      "direction": "",
-      "municipality": "Torrejón de Ardoz",
-      "province": "Madrid",
-      "severity": "",
-      "startTime": "2026-12-26T00:57:04.000+01:00"
+      "startTime": "2026-12-26T05:57:47.000+01:00"
     }
   ]
 }
